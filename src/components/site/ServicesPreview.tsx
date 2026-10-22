@@ -4,6 +4,7 @@ import { useMemo } from "react";
 import Link from "next/link";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import type { Service, ServiceCategory } from "@/types/database";
+import { ServicePrice } from "@/components/services/ServicePrice";
 
 const MAX_ITEMS = 4;
 
@@ -25,17 +26,11 @@ function ServiceCard({
           <p className="mt-1 text-sm text-foreground/50">{categoryTitle}</p>
         )}
       </div>
-      <p
-        className={`min-w-0 whitespace-normal break-words font-semibold ${
-          service.price != null
-            ? "text-sm text-brand-yellow-dark"
-            : "text-xs text-foreground/40"
-        }`}
-      >
-        {service.price != null
-          ? `${service.price} ${service.currency}`
-          : t.servicesPriceOnRequest}
-      </p>
+      <ServicePrice
+        service={service}
+        freeText={t.servicesFree}
+        requestText={t.servicesPriceOnRequest}
+      />
     </div>
   );
 }

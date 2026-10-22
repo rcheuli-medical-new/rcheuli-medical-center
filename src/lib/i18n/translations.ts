@@ -29,6 +29,7 @@ export interface Dict {
   servicesSearchPlaceholder: string;
   servicesAllCategories: string;
   servicesPriceOnRequest: string;
+  servicesFree: string;
   servicesNoResults: string;
   servicesPreviewTitle: string;
   servicesPreviewSubtitle: string;
@@ -81,6 +82,7 @@ export const translations: Record<Lang, Dict> = {
     servicesSearchPlaceholder: "მოძებნეთ სერვისი...",
     servicesAllCategories: "ყველა კატეგორია",
     servicesPriceOnRequest: "საფასო წარმოადგინეთ მოთხოვნით",
+    servicesFree: "უფასო",
     servicesNoResults: "სერვისები ვერ მოიძებნა",
     servicesPreviewTitle: "ჩვენი სერვისები",
     servicesPreviewSubtitle: "ყველაზე მოთხოვნადი სერვისები ჩვენი კლინიკიდან",
@@ -131,6 +133,7 @@ export const translations: Record<Lang, Dict> = {
     servicesSearchPlaceholder: "Поиск услуги...",
     servicesAllCategories: "Все категории",
     servicesPriceOnRequest: "Цена по запросу",
+    servicesFree: "Бесплатно",
     servicesNoResults: "Услуги не найдены",
     servicesPreviewTitle: "Наши услуги",
     servicesPreviewSubtitle: "Самые востребованные услуги нашей клиники",
@@ -181,6 +184,7 @@ export const translations: Record<Lang, Dict> = {
     servicesSearchPlaceholder: "Search services...",
     servicesAllCategories: "All categories",
     servicesPriceOnRequest: "Price on request",
+    servicesFree: "Free",
     servicesNoResults: "No services found",
     servicesPreviewTitle: "Our services",
     servicesPreviewSubtitle: "The most requested services at our clinic",

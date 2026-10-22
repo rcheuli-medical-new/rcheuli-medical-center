@@ -24,9 +24,11 @@ function emptyService(categoryId: string, sortOrder: number): DraftService {
     title_ka: "",
     title_en: "",
     price: null,
+    old_price: null,
     currency: "GEL",
     sort_order: sortOrder,
     is_featured: false,
+    is_planned: false,
   };
 }
 
@@ -137,6 +139,8 @@ export default function ServicesAdminPage() {
       title_ka: editingService.title_ka,
       title_en: editingService.title_en,
       price: editingService.price,
+      old_price: editingService.old_price,
+      is_planned: editingService.is_planned,
       sort_order: editingService.sort_order,
     };
 
@@ -413,6 +417,43 @@ export default function ServicesAdminPage() {
                 className="w-full rounded-lg border border-border-soft bg-background px-3 py-2 text-sm outline-none focus:border-brand-red"
               />
             </div>
+
+            <div className="mt-4 flex flex-col gap-1.5">
+              <label
+                htmlFor="service-old-price"
+                className="text-sm font-medium text-foreground/70"
+              >
+                {t.serviceOldPrice}
+              </label>
+              <input
+                id="service-old-price"
+                type="number"
+                inputMode="decimal"
+                min={0}
+                step="0.01"
+                placeholder={t.serviceOldPricePlaceholder}
+                value={editingService.old_price ?? ""}
+                onChange={(e) =>
+                  setEditingService({
+                    ...editingService,
+                    old_price:
+                      e.target.value === "" ? null : Number(e.target.value),
+                  })
+                }
+                className="w-full rounded-lg border border-border-soft bg-background px-3 py-2 text-sm outline-none focus:border-brand-red"
+              />
+            </div>
+
+            <label className="mt-4 flex items-center justify-between gap-3 text-sm text-foreground/70">
+              {t.servicePlanned}
+              <ToggleSwitch
+                checked={editingService.is_planned}
+                onChange={(is_planned) =>
+                  setEditingService({ ...editingService, is_planned })
+                }
+                label={t.servicePlanned}
+              />
+            </label>
 
             {error && (
               <p className="mt-3 text-sm text-brand-red-dark">{error}</p>

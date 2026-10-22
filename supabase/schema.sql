@@ -68,6 +68,10 @@ alter table promotions add column if not exists old_price numeric;
 -- Services: mark specific services to feature in the homepage preview
 alter table services add column if not exists is_featured boolean default false;
 
+-- Services: previous price shown struck-through, and planned vaccines shown as free
+alter table services add column if not exists old_price numeric;
+alter table services add column if not exists is_planned boolean not null default false;
+
 alter table promotions enable row level security;
 
 -- Public read: only active promotions

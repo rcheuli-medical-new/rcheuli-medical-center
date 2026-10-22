@@ -34,9 +34,11 @@ export interface Service {
   title_ka: string;
   title_en: string;
   price: number | null;
+  old_price: number | null;
   currency: string;
   sort_order: number;
   is_featured: boolean;
+  is_planned: boolean;
 }
 
 export interface Promotion {

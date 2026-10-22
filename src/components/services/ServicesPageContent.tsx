@@ -3,11 +3,7 @@
 import { useMemo, useState } from "react";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import type { Service, ServiceCategory } from "@/types/database";
-
-function formatPrice(service: Service, priceOnRequestText: string) {
-  if (service.price == null) return priceOnRequestText;
-  return `${service.price} ${service.currency}`;
-}
+import { ServicePrice } from "@/components/services/ServicePrice";
 
 export function ServicesPageContent({
   categories,
@@ -156,15 +152,11 @@ export function ServicesPageContent({
                         }
                       </span>
                       <span className="mt-2.5 flex-1 border-b border-dotted border-border-soft" />
-                      <span
-                        className={
-                          service.price != null
-                            ? "shrink-0 whitespace-nowrap text-right text-sm font-semibold text-brand-yellow-dark"
-                            : "min-w-0 whitespace-normal text-right text-xs font-semibold text-foreground/40"
-                        }
-                      >
-                        {formatPrice(service, t.servicesPriceOnRequest)}
-                      </span>
+                      <ServicePrice
+                        service={service}
+                        freeText={t.servicesFree}
+                        requestText={t.servicesPriceOnRequest}
+                      />
                     </li>
                   ))}
                 </ul>

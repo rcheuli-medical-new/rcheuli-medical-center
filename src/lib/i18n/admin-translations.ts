@@ -85,6 +85,9 @@ export interface AdminDict {
   serviceCategoryEmpty: string;
   servicePrice: string;
   servicePricePlaceholder: string;
+  serviceOldPrice: string;
+  serviceOldPricePlaceholder: string;
+  servicePlanned: string;
   serviceFeatured: string;
   serviceCategoryTitleRequired: string;
   serviceTitleRequired: string;
@@ -181,6 +184,9 @@ export const adminTranslations: Record<AdminLang, AdminDict> = {
     serviceCategoryEmpty: "სერვისები არ არის",
     servicePrice: "ფასი (GEL)",
     servicePricePlaceholder: "მითითებული არ არის",
+    serviceOldPrice: "ძველი ფასი (GEL)",
+    serviceOldPricePlaceholder: "მითითებული არ არის",
+    servicePlanned: "გეგმიური, უფასო",
     serviceFeatured: publicKa.adminServiceFeaturedLabel,
     serviceCategoryTitleRequired:
       "მიუთითეთ კატეგორიის დასახელება (მინიმუმ რუსულად).",
@@ -270,6 +276,9 @@ export const adminTranslations: Record<AdminLang, AdminDict> = {
     serviceCategoryEmpty: "Нет услуг",
     servicePrice: "Цена (GEL)",
     servicePricePlaceholder: "Не указана",
+    serviceOldPrice: "Старая цена (GEL)",
+    serviceOldPricePlaceholder: "Не указана",
+    servicePlanned: "Плановая, бесплатно",
     serviceFeatured: "Показывать на главной",
     serviceCategoryTitleRequired:
       "Укажите название категории (хотя бы по-русски).",
