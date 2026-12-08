@@ -3,11 +3,11 @@
 import Link from "next/link";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { DoctorCard } from "@/components/doctors/DoctorCard";
-import type { Doctor } from "@/types/database";
+import type { PreviewDoctor } from "@/lib/clinic-preview";
 
 const MAX_ITEMS = 4;
 
-export function DoctorsPreview({ doctors }: { doctors: Doctor[] }) {
+export function DoctorsPreview({ doctors }: { doctors: PreviewDoctor[] }) {
   const { t } = useLanguage();
   const visible = doctors.slice(0, MAX_ITEMS);
 
@@ -29,7 +29,7 @@ export function DoctorsPreview({ doctors }: { doctors: Doctor[] }) {
         ) : (
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {visible.map((doctor) => (
-              <DoctorCard key={doctor.id} doctor={doctor} bioLines={2} />
+              <DoctorCard key={doctor.slug} doctor={doctor} bioLines={2} />
             ))}
           </div>
         )}

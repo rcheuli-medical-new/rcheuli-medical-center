@@ -44,6 +44,14 @@ export interface Dict {
   doctorsPreviewSubtitle: string;
   doctorsPreviewEmpty: string;
   doctorsViewAllButton: string;
+  doctorsBook: string;
+  doctorsPrice: string;
+  doctorsHours: string;
+  doctorsAbout: string;
+  doctorsExperience: string;
+  doctorsEducation: string;
+  doctorsBack: string;
+  doctorsMinutes: string;
   promotionsTitle: string;
   promotionsUntilLabel: string;
   contactsTitle: string;
@@ -97,6 +105,14 @@ export const translations: Record<Lang, Dict> = {
     doctorsPreviewSubtitle: "ჩვენი გამოცდილი სამედიცინო გუნდი",
     doctorsPreviewEmpty: "ინფორმაცია მალე გამოჩნდება",
     doctorsViewAllButton: "ყველა ექიმი",
+    doctorsBook: "ჩაწერა",
+    doctorsPrice: "კონსულტაცია",
+    doctorsHours: "მიღების საათები",
+    doctorsAbout: "ექიმის შესახებ",
+    doctorsExperience: "გამოცდილება",
+    doctorsEducation: "განათლება",
+    doctorsBack: "ყველა ექიმი",
+    doctorsMinutes: "წუთი",
     promotionsTitle: "აქციები",
     promotionsUntilLabel: "ვადა:",
     contactsTitle: "კონტაქტი",
@@ -148,6 +164,14 @@ export const translations: Record<Lang, Dict> = {
     doctorsPreviewSubtitle: "Наша опытная команда врачей",
     doctorsPreviewEmpty: "Информация скоро появится",
     doctorsViewAllButton: "Все врачи",
+    doctorsBook: "Записаться",
+    doctorsPrice: "Консультация",
+    doctorsHours: "Часы приёма",
+    doctorsAbout: "О враче",
+    doctorsExperience: "Опыт",
+    doctorsEducation: "Образование",
+    doctorsBack: "Все врачи",
+    doctorsMinutes: "мин",
     promotionsTitle: "Акции",
     promotionsUntilLabel: "до",
     contactsTitle: "Контакты",
@@ -199,6 +223,14 @@ export const translations: Record<Lang, Dict> = {
     doctorsPreviewSubtitle: "Our experienced medical team",
     doctorsPreviewEmpty: "Information coming soon",
     doctorsViewAllButton: "All doctors",
+    doctorsBook: "Book",
+    doctorsPrice: "Consultation",
+    doctorsHours: "Appointment hours",
+    doctorsAbout: "About the doctor",
+    doctorsExperience: "Experience",
+    doctorsEducation: "Education",
+    doctorsBack: "All doctors",
+    doctorsMinutes: "min",
     promotionsTitle: "Actions",
     promotionsUntilLabel: "until",
     contactsTitle: "Contacts",
@@ -217,10 +249,14 @@ export const translations: Record<Lang, Dict> = {
 };
 
 // Display name of each spoken-language code, per current site language.
-export const LANGUAGE_NAMES: Record<Lang, Record<Lang, string>> = {
+export const LANGUAGE_NAMES: Record<string, Record<Lang, string>> = {
   ka: { ka: "ქართული", ru: "Грузинский", en: "Georgian" },
   ru: { ka: "რუსული", ru: "Русский", en: "Russian" },
   en: { ka: "ინგლისური", ru: "Английский", en: "English" },
+  pl: { ka: "პოლონური", ru: "Польский", en: "Polish" },
+  uk: { ka: "უკრაინული", ru: "Украинский", en: "Ukrainian" },
+  az: { ka: "აზერბაიჯანული", ru: "Азербайджанский", en: "Azerbaijani" },
+  tr: { ka: "თურქული", ru: "Турецкий", en: "Turkish" },
 };
 
 // BCP-47 locale for formatting dates/numbers per current site language.

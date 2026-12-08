@@ -1,0 +1,382 @@
+[
+  {
+    "slug": "pelvis-female-transvaginal",
+    "price": 120,
+    "url": {
+      "ka": "https://bigmed.ge/diagnostics/ultrasound/pelvis-female-transvaginal",
+      "ru": "https://bigmed.ge/ru/diagnostics/ultrasound/pelvis-female-transvaginal",
+      "en": "https://bigmed.ge/en/diagnostics/ultrasound/pelvis-female-transvaginal"
+    },
+    "title": {
+      "ka": "მცირე მენჯის ექოსკოპია ქალებში",
+      "ru": "УЗИ малого таза у женщин",
+      "en": "Pelvic ultrasound for women"
+    },
+    "subtitle": {
+      "ka": "ტრანსვაგინალური",
+      "ru": "Трансвагинально",
+      "en": "Transvaginal"
+    },
+    "sort_order": 1
+  },
+  {
+    "slug": "pelvis-female-transabdominal",
+    "price": 110,
+    "url": {
+      "ka": "https://bigmed.ge/diagnostics/ultrasound/pelvis-female-transabdominal",
+      "ru": "https://bigmed.ge/ru/diagnostics/ultrasound/pelvis-female-transabdominal",
+      "en": "https://bigmed.ge/en/diagnostics/ultrasound/pelvis-female-transabdominal"
+    },
+    "title": {
+      "ka": "მცირე მენჯის ექოსკოპია ქალებში",
+      "ru": "УЗИ малого таза у женщин",
+      "en": "Pelvic ultrasound for women"
+    },
+    "subtitle": {
+      "ka": "ტრანსაბდომინალური",
+      "ru": "Трансабдоминально",
+      "en": "Transabdominal"
+    },
+    "sort_order": 2
+  },
+  {
+    "slug": "abdomen",
+    "price": 120,
+    "url": {
+      "ka": "https://bigmed.ge/diagnostics/ultrasound/abdomen",
+      "ru": "https://bigmed.ge/ru/diagnostics/ultrasound/abdomen",
+      "en": "https://bigmed.ge/en/diagnostics/ultrasound/abdomen"
+    },
+    "title": {
+      "ka": "მუცლის ღრუს ექოსკოპია",
+      "ru": "УЗИ брюшной полости",
+      "en": "Abdominal ultrasound"
+    },
+    "subtitle": {
+      "ka": "ღვიძლი, ნაღვლის ბუშტი, პანკრეასი, ელენთა",
+      "ru": "Печень, желчный пузырь, поджелудочная железа, селезёнка",
+      "en": "Liver, gallbladder, pancreas, spleen"
+    },
+    "sort_order": 3
+  },
+  {
+    "slug": "bladder",
+    "price": 120,
+    "url": {
+      "ka": "https://bigmed.ge/diagnostics/ultrasound/bladder",
+      "ru": "https://bigmed.ge/ru/diagnostics/ultrasound/bladder",
+      "en": "https://bigmed.ge/en/diagnostics/ultrasound/bladder"
+    },
+    "title": {
+      "ka": "შარდის ბუშტის ექოსკოპია",
+      "ru": "УЗИ мочевого пузыря",
+      "en": "Bladder ultrasound"
+    },
+    "subtitle": {
+      "ka": "",
+      "ru": "",
+      "en": ""
+    },
+    "sort_order": 4
+  },
+  {
+    "slug": "kidneys-adrenals",
+    "price": 120,
+    "url": {
+      "ka": "https://bigmed.ge/diagnostics/ultrasound/kidneys-adrenals",
+      "ru": "https://bigmed.ge/ru/diagnostics/ultrasound/kidneys-adrenals",
+      "en": "https://bigmed.ge/en/diagnostics/ultrasound/kidneys-adrenals"
+    },
+    "title": {
+      "ka": "თირკმელებისა და თირკმელზედა ჯირკვლების ექოსკოპია",
+      "ru": "УЗИ почек и надпочечников",
+      "en": "Kidney and adrenal ultrasound"
+    },
+    "subtitle": {
+      "ka": "რეტროპერიტონეული სივრცე",
+      "ru": "Забрюшинное пространство",
+      "en": "Retroperitoneal"
+    },
+    "sort_order": 5
+  },
+  {
+    "slug": "breast",
+    "price": 120,
+    "url": {
+      "ka": "https://bigmed.ge/diagnostics/ultrasound/breast",
+      "ru": "https://bigmed.ge/ru/diagnostics/ultrasound/breast",
+      "en": "https://bigmed.ge/en/diagnostics/ultrasound/breast"
+    },
+    "title": {
+      "ka": "სარძევე ჯირკვლების ექოსკოპია",
+      "ru": "УЗИ молочных желёз",
+      "en": "Breast ultrasound"
+    },
+    "subtitle": {
+      "ka": "",
+      "ru": "",
+      "en": ""
+    },
+    "sort_order": 6
+  },
+  {
+    "slug": "salivary-glands",
+    "price": 60,
+    "url": {
+      "ka": "https://bigmed.ge/diagnostics/ultrasound/salivary-glands",
+      "ru": "https://bigmed.ge/ru/diagnostics/ultrasound/salivary-glands",
+      "en": "https://bigmed.ge/en/diagnostics/ultrasound/salivary-glands"
+    },
+    "title": {
+      "ka": "სანერწყვე ჯირკვლების ექოსკოპია",
+      "ru": "УЗИ слюнных желёз",
+      "en": "Salivary gland ultrasound"
+    },
+    "subtitle": {
+      "ka": "",
+      "ru": "",
+      "en": ""
+    },
+    "sort_order": 7
+  },
+  {
+    "slug": "lymph-nodes",
+    "price": 90,
+    "url": {
+      "ka": "https://bigmed.ge/diagnostics/ultrasound/lymph-nodes",
+      "ru": "https://bigmed.ge/ru/diagnostics/ultrasound/lymph-nodes",
+      "en": "https://bigmed.ge/en/diagnostics/ultrasound/lymph-nodes"
+    },
+    "title": {
+      "ka": "ლიმფური კვანძების ექოსკოპია",
+      "ru": "УЗИ лимфатических узлов",
+      "en": "Lymph node ultrasound"
+    },
+    "subtitle": {
+      "ka": "",
+      "ru": "",
+      "en": ""
+    },
+    "sort_order": 8
+  },
+  {
+    "slug": "soft-tissues",
+    "price": 110,
+    "url": {
+      "ka": "https://bigmed.ge/diagnostics/ultrasound/soft-tissues",
+      "ru": "https://bigmed.ge/ru/diagnostics/ultrasound/soft-tissues",
+      "en": "https://bigmed.ge/en/diagnostics/ultrasound/soft-tissues"
+    },
+    "title": {
+      "ka": "რბილი ქსოვილების ექოსკოპია",
+      "ru": "УЗИ мягких тканей",
+      "en": "Soft tissue ultrasound"
+    },
+    "subtitle": {
+      "ka": "",
+      "ru": "",
+      "en": ""
+    },
+    "sort_order": 9
+  },
+  {
+    "slug": "pleural-cavity",
+    "price": 80,
+    "url": {
+      "ka": "https://bigmed.ge/diagnostics/ultrasound/pleural-cavity",
+      "ru": "https://bigmed.ge/ru/diagnostics/ultrasound/pleural-cavity",
+      "en": "https://bigmed.ge/en/diagnostics/ultrasound/pleural-cavity"
+    },
+    "title": {
+      "ka": "პლევრის ღრუს ექოსკოპია",
+      "ru": "УЗИ плевральной полости",
+      "en": "Pleural cavity ultrasound"
+    },
+    "subtitle": {
+      "ka": "",
+      "ru": "",
+      "en": ""
+    },
+    "sort_order": 10
+  },
+  {
+    "slug": "eye",
+    "price": 60,
+    "url": {
+      "ka": "https://bigmed.ge/diagnostics/ultrasound/eye",
+      "ru": "https://bigmed.ge/ru/diagnostics/ultrasound/eye",
+      "en": "https://bigmed.ge/en/diagnostics/ultrasound/eye"
+    },
+    "title": {
+      "ka": "თვალის ექოსკოპია",
+      "ru": "УЗИ глаза",
+      "en": "Eye (ocular) ultrasound"
+    },
+    "subtitle": {
+      "ka": "",
+      "ru": "",
+      "en": ""
+    },
+    "sort_order": 11
+  },
+  {
+    "slug": "prostate",
+    "price": 120,
+    "url": {
+      "ka": "https://bigmed.ge/diagnostics/ultrasound/prostate",
+      "ru": "https://bigmed.ge/ru/diagnostics/ultrasound/prostate",
+      "en": "https://bigmed.ge/en/diagnostics/ultrasound/prostate"
+    },
+    "title": {
+      "ka": "წინამდებარე ჯირკვლის ექოსკოპია",
+      "ru": "УЗИ предстательной железы",
+      "en": "Prostate ultrasound"
+    },
+    "subtitle": {
+      "ka": "ტრანსრექტალური ან ტრანსაბდომინალური",
+      "ru": "ТРУЗИ или через живот",
+      "en": "Transrectal or transabdominal"
+    },
+    "sort_order": 12
+  },
+  {
+    "slug": "scrotum",
+    "price": 120,
+    "url": {
+      "ka": "https://bigmed.ge/diagnostics/ultrasound/scrotum",
+      "ru": "https://bigmed.ge/ru/diagnostics/ultrasound/scrotum",
+      "en": "https://bigmed.ge/en/diagnostics/ultrasound/scrotum"
+    },
+    "title": {
+      "ka": "სათესლე პარკის ექოსკოპია",
+      "ru": "УЗИ мошонки",
+      "en": "Scrotal ultrasound"
+    },
+    "subtitle": {
+      "ka": "",
+      "ru": "",
+      "en": ""
+    },
+    "sort_order": 13
+  },
+  {
+    "slug": "joints",
+    "price": 120,
+    "url": {
+      "ka": "https://bigmed.ge/diagnostics/ultrasound/joints",
+      "ru": "https://bigmed.ge/ru/diagnostics/ultrasound/joints",
+      "en": "https://bigmed.ge/en/diagnostics/ultrasound/joints"
+    },
+    "title": {
+      "ka": "სახსრების ექოსკოპია",
+      "ru": "УЗИ суставов",
+      "en": "Joint ultrasound"
+    },
+    "subtitle": {
+      "ka": "მუხლის, იდაყვის, მენჯ-ბარძაყის, მხრის, კოჭ-წვივის",
+      "ru": "Коленные, локтевые, тазобедренные, плечевые, голеностопные",
+      "en": "Knee, elbow, hip, shoulder, ankle"
+    },
+    "sort_order": 14
+  },
+  {
+    "slug": "vessels-lower-limbs",
+    "price": 120,
+    "url": {
+      "ka": "https://bigmed.ge/diagnostics/ultrasound/vessels-lower-limbs",
+      "ru": "https://bigmed.ge/ru/diagnostics/ultrasound/vessels-lower-limbs",
+      "en": "https://bigmed.ge/en/diagnostics/ultrasound/vessels-lower-limbs"
+    },
+    "title": {
+      "ka": "ქვედა კიდურების სისხლძარღვების ექოსკოპია",
+      "ru": "УЗИ сосудов нижних конечностей",
+      "en": "Lower limb vascular ultrasound"
+    },
+    "subtitle": {
+      "ka": "",
+      "ru": "",
+      "en": ""
+    },
+    "sort_order": 15
+  },
+  {
+    "slug": "vessels-upper-limbs",
+    "price": 120,
+    "url": {
+      "ka": "https://bigmed.ge/diagnostics/ultrasound/vessels-upper-limbs",
+      "ru": "https://bigmed.ge/ru/diagnostics/ultrasound/vessels-upper-limbs",
+      "en": "https://bigmed.ge/en/diagnostics/ultrasound/vessels-upper-limbs"
+    },
+    "title": {
+      "ka": "ზედა კიდურების სისხლძარღვების ექოსკოპია",
+      "ru": "УЗИ сосудов верхних конечностей",
+      "en": "Upper limb vascular ultrasound"
+    },
+    "subtitle": {
+      "ka": "",
+      "ru": "",
+      "en": ""
+    },
+    "sort_order": 16
+  },
+  {
+    "slug": "vessels-abdomen",
+    "price": 120,
+    "url": {
+      "ka": "https://bigmed.ge/diagnostics/ultrasound/vessels-abdomen",
+      "ru": "https://bigmed.ge/ru/diagnostics/ultrasound/vessels-abdomen",
+      "en": "https://bigmed.ge/en/diagnostics/ultrasound/vessels-abdomen"
+    },
+    "title": {
+      "ka": "მუცლის ღრუს სისხლძარღვების ექოსკოპია",
+      "ru": "УЗИ сосудов брюшной полости",
+      "en": "Abdominal vascular ultrasound"
+    },
+    "subtitle": {
+      "ka": "",
+      "ru": "",
+      "en": ""
+    },
+    "sort_order": 17
+  },
+  {
+    "slug": "vessels-pelvis",
+    "price": 120,
+    "url": {
+      "ka": "https://bigmed.ge/diagnostics/ultrasound/vessels-pelvis",
+      "ru": "https://bigmed.ge/ru/diagnostics/ultrasound/vessels-pelvis",
+      "en": "https://bigmed.ge/en/diagnostics/ultrasound/vessels-pelvis"
+    },
+    "title": {
+      "ka": "მცირე მენჯის სისხლძარღვების ექოსკოპია",
+      "ru": "УЗИ сосудов малого таза",
+      "en": "Pelvic vascular ultrasound"
+    },
+    "subtitle": {
+      "ka": "",
+      "ru": "",
+      "en": ""
+    },
+    "sort_order": 18
+  },
+  {
+    "slug": "echocardiography",
+    "price": 90,
+    "url": {
+      "ka": "https://bigmed.ge/diagnostics/ultrasound/echocardiography",
+      "ru": "https://bigmed.ge/ru/diagnostics/ultrasound/echocardiography",
+      "en": "https://bigmed.ge/en/diagnostics/ultrasound/echocardiography"
+    },
+    "title": {
+      "ka": "ექოკარდიოგრაფია მოზრდილებისთვის",
+      "ru": "ЭхоКГ",
+      "en": "Echocardiography"
+    },
+    "subtitle": {
+      "ka": "",
+      "ru": "Взрослым",
+      "en": "Adults"
+    },
+    "sort_order": 19
+  }
+]

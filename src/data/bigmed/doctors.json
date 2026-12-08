@@ -1,0 +1,1412 @@
+[
+  {
+    "slug": "elena-zubova",
+    "workplace_id": "212695de-1d0b-4807-bf21-ac45640062f0",
+    "doctor_key": "d7b5f2f11f4ffa02",
+    "booking_mode": "slots",
+    "price_amount": 130,
+    "duration_minutes": 30,
+    "languages": [
+      "ru"
+    ],
+    "phone": null,
+    "branch": "რჩეული პეკინი",
+    "address": {
+      "en": "Pekini Avenue, 5",
+      "ru": "Проспект Пекина, 5",
+      "ka": "პეკინის გამზირი, 5"
+    },
+    "photo_url": "/images/doctors/elena-zubova.jpg",
+    "locales": {
+      "ka": {
+        "name": "ელენა ზუბოვა",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/nq89X3GJyQZv8pgYEBKlZVDIE6E0lidhbnRkOC3U.jpg",
+        "specialties": [
+          "სისხლძარღვთა ქირურგი",
+          "ფლებოლოგი"
+        ],
+        "about": "2024 წლამდე ვცხოვრობდი და ვმუშაობდი სანქტ-პეტერბურგში.\n\n2024 წლიდან ვცხოვრობ და ვმუშაობ თბილისში.",
+        "experience": [
+          "2014 — 2024: გულ-სისხლძარღვთა ქირურგი — ვ. ა. ალმაზოვის სახელობის ფედერალური ცენტრი, სანქტ-პეტერბურგი"
+        ],
+        "education": [
+          "2019: XXIV საერთაშორისო სამეცნიერო-პრაქტიკული კონფერენცია — სანქტ-პეტერბურგი (კურსი, კვალიფიკაციის ამაღლება)",
+          "2016: IV მემორიალური სამეცნიერო-პრაქტიკული კონფერენცია „ინოვაციები ქირურგიაში“ (აკად. ფ. უგლოვის 112 წლისთავი) (კურსი, კვალიფიკაციის ამაღლება)",
+          "2014: კვალიფიკაციის ამაღლება ულტრაბგერით დიაგნოსტიკაში — ი. პ. პავლოვის სახელობის პირველი სანქტ-პეტერბურგის სახელმწიფო სამედიცინო უნივერსიტეტი, სანქტ-პეტერბურგი (კურსი, კვალიფიკაციის ამაღლება)",
+          "2009 — 2013: ორდინატურა და ასპირანტურა გულ-სისხლძარღვთა ქირურგიაში — ვ. ა. ალმაზოვის სახელობის ეროვნული სამედიცინო კვლევითი ცენტრი, სანქტ-პეტერბურგი",
+          "2011: ქვედა კიდურების კრიტიკული იშემიის რენტგენოენდოვასკულური მკურნალობის პირველი კურსი საერთაშორისო მონაწილეობით — სანქტ-პეტერბურგი (კურსი, კვალიფიკაციის ამაღლება)",
+          "2009: კურსი „სისხლძარღვოვანი და მიკროსისხლძარღვოვანი ქირურგიის საფუძვლები“ — ი. პ. პავლოვის სახელობის პირველი სანქტ-პეტერბურგის სახელმწიფო სამედიცინო უნივერსიტეტი, სანქტ-პეტერბურგი (კურსი, კვალიფიკაციის ამაღლება)",
+          "2008: ინტერნატურა ქირურგიაში — სანქტ-პეტერბურგის სახელმწიფო უნივერსიტეტი, სანქტ-პეტერბურგი",
+          "2007: კონფერენცია „ფუნდამენტური მეცნიერება და კლინიკური მედიცინა“ — სანქტ-პეტერბურგი (კურსი, კვალიფიკაციის ამაღლება)",
+          "2007: სამკურნალო საქმე — სანქტ-პეტერბურგის სახელმწიფო უნივერსიტეტი, სანქტ-პეტერბურგი"
+        ],
+        "hours": "ორშაბათი, სამშაბათი 10:30–15:00"
+      },
+      "ru": {
+        "name": "Елена Зубова",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/nq89X3GJyQZv8pgYEBKlZVDIE6E0lidhbnRkOC3U.jpg",
+        "specialties": [
+          "Сосудистый хирург",
+          "Флеболог"
+        ],
+        "about": "Жила и работала в Санкт-Петербурге до 2024 г. С 2024 г. живу и работаю в Тбилиси.",
+        "experience": [
+          "2014 — 2024: Сердечно-сосудистый хирург — Федеральный центр им. В. А. Алмазова, Санкт-Петербург"
+        ],
+        "education": [
+          "2019: XXIV Международная научно-практическая конференция — Санкт-Петербург (Курс, повышение квалификации)",
+          "2016: IV мемориальная научно-практическая конференция «Инновации в хирургии» (к 112-летию акад. Ф. Г. Углова) (Курс, повышение квалификации)",
+          "2014: Повышение квалификации по ультразвуковой диагностике — Первый Санкт-Петербургский государственный медицинский университет им. акад. И. П. Павлова, Санкт-Петербург (Курс, повышение квалификации)",
+          "2009 — 2013: Ординатура и аспирантура по сердечно-сосудистой хирургии — Национальный медицинский исследовательский центр им. В. А. Алмазова, Санкт-Петербург",
+          "2011: Первый курс по рентгенэндоваскулярному лечению критической ишемии нижних конечностей с международным участием — Санкт-Петербург (Курс, повышение квалификации)",
+          "2009: Курс «Основы сосудистой и микрососудистой хирургии» — Первый Санкт-Петербургский государственный медицинский университет им. акад. И. П. Павлова, Санкт-Петербург (Курс, повышение квалификации)",
+          "2008: Интернатура по хирургии — Санкт-Петербургский государственный университет, Санкт-Петербург",
+          "2007: Конференция «Фундаментальная наука и клиническая медицина» — Санкт-Петербург (Курс, повышение квалификации)",
+          "2007: Лечебное дело — Санкт-Петербургский государственный университет, Санкт-Петербург"
+        ],
+        "hours": "Понедельник, Вторник 10:30–15:00"
+      },
+      "en": {
+        "name": "Elena Zubova",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/nq89X3GJyQZv8pgYEBKlZVDIE6E0lidhbnRkOC3U.jpg",
+        "specialties": [
+          "Vascular Surgeon",
+          "Phlebologist"
+        ],
+        "about": "Lived and worked in Saint Petersburg until 2024. Since 2024, living and working in Tbilisi.",
+        "experience": [
+          "2014 — 2024: Cardiovascular surgeon — Almazov Federal Centre, Saint Petersburg"
+        ],
+        "education": [
+          "2019: 24th International Scientific and Practical Conference — Saint Petersburg (Course or training)",
+          "2016: 4th Memorial Scientific and Practical Conference “Innovations in Surgery” (Academician F. G. Uglov 112th anniversary) (Course or training)",
+          "2014: Advanced training in Ultrasound Diagnostics — Pavlov First Saint Petersburg State Medical University, Saint Petersburg (Course or training)",
+          "2009 — 2013: Residency and postgraduate studies in Cardiovascular Surgery — Almazov National Medical Research Centre, Saint Petersburg",
+          "2011: First course on endovascular treatment of critical lower-limb ischaemia (with international participation) — Saint Petersburg (Course or training)",
+          "2009: Course “Fundamentals of Vascular and Microvascular Surgery” — Pavlov First Saint Petersburg State Medical University, Saint Petersburg (Course or training)",
+          "2008: Internship in Surgery — Saint Petersburg State University, Saint Petersburg",
+          "2007: Conference “Fundamental Science and Clinical Medicine” — Saint Petersburg (Course or training)",
+          "2007: General Medicine — Saint Petersburg State University, Saint Petersburg"
+        ],
+        "hours": "Monday, Tuesday 10:30–15:00"
+      }
+    }
+  },
+  {
+    "slug": "marika-otkhozoria",
+    "workplace_id": "5c75a9f4-8840-4ee5-ab5d-3d09b415ffce",
+    "doctor_key": "dfb1df4b0b033913",
+    "booking_mode": "slots",
+    "price_amount": 100,
+    "duration_minutes": 60,
+    "languages": [
+      "en",
+      "ru",
+      "ka"
+    ],
+    "phone": null,
+    "branch": "რჩეული პეკინი",
+    "address": {
+      "en": "Pekini Avenue, 5",
+      "ru": "Проспект Пекина, 5",
+      "ka": "პეკინის გამზირი, 5"
+    },
+    "photo_url": "/images/doctors/marika-otkhozoria.jpg",
+    "locales": {
+      "ka": {
+        "name": "მარიკა ოთხოზორია",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/14mponn4qRfsWUfKwIB00aA02qfJVtKCUBgw4LuB.jpg",
+        "specialties": [
+          "გინეკოლოგი",
+          "ონკო-გინეკოლოგი"
+        ],
+        "about": "საშვილოსნოს მიომა, ენდომეტრიოზი, საკვერცხის კისტა, საშვილოსნოს ყელის ეროზია, უნაყოფობა, მენსტრუალური ციკლის დარღვევები, მენოპაუზა, HPV, ლაბიოპლასტიკა, ლაპაროსკოპია და ჰისტეროსკოპია\n\nმე ვარ მარიკა ოთხოზორია, **მაღალკვალიფიციური ქირურგ-გინეკოლოგი** 20-წლიანი უწყვეტი კლინიკური და საოპერაციო გამოცდილებით. წლების განმავლობაში მიღებული ფართო პრაქტიკული ცოდნა, **მტკიცებულებებზე დაფუძნებული მედიცინის** რწმენა და თანამედროვე გაიდლაინების მკაცრი დაცვა მაძლევს შესაძლებლობას, თითოეულ პაციენტს შევთავაზო სანდო, უსაფრთხო და შედეგზე ორიენტირებული დახმარება ქალთა ჯანმრთელობის დაცვის ყველა ეტაპზე.\n\n**საერთაშორისო პრაქტიკა და გამოცდილება**\n\nჩემი პროფესიული განვითარების ერთ-ერთი მთავარი საფუძველი არის **საგანგებოდ საზღვარგარეთ დაგროვილი მრავალწლიანი გამოცდილება**. სხვადასხვა ქვეყნის წამყვან კლინიკებში მუშაობამ გადამაწყვეტი როლი ითამაშა იმაში, რომ ყოველდღიურ საქმიანობაში დანერგილი მაქვს საერთაშორისო სტანდარტები და ინოვაციური ქირურგიული მიდგომები.\n\n- **ისრაელი:** პრაქტიკული საქმიანობა **მინიმალურად ინვაზიური და ენდოსკოპიური ქირურგიის** მიმართულებით, ულტრათანამედროვე ტექნოლოგიებისა და მაღალტექნოლოგიური აპარატურის გამოყენებით.\n- **რუსეთი:** ფართო კლინიკური პრაქტიკა მრავალპროფილურ ჰოსპიტალებში, რთული გინეკოლოგიური პათოლოგიების ქირურგიული მართვა და მაღალი სირთულის ოპერაციებში აქტიური მონაწილეობა.\n- **უკრაინა:** მჭიდრო თანამშრომლობა ოპერატიული გინეკოლოგიის ცნობილ სპეციალისტებთან და **თანამედროვე ქირურგიული გაიდლაინების** ყოველდღიურ პრაქტიკაში ინტეგრირება.\n\n**ძირითადი მიმართულებები და კომპეტენციები**\n\nროგორც ქირურგ-გინეკოლოგი, განსაკუთრებულ ყურადღებას ვუთმობ როგორც დიაგნოსტიკაში სიზუსტეს, ასევე მკურნალობის სტრატეგიის ინდივიდუალურ შერჩევას. ჩემს საქმიანობაში ძირითადი ფოკუსი შემდეგ მიმართულებებზეა:\n\n- **გინეკოლოგიური პათოლოგიების სრული სპექტრის** კონსერვატიული და ქირურგიული მკურნალობა.\n- **თანამედროვე ენდოსკოპიური ქირურგია** – ლაპაროსკოპიული და ჰისტეროსკოპიული ჩარევები, რაც პაციენტისთვის ნაკლებ ტრავმასა და უფრო სწრაფ რეაბილიტაციას უზრუნველყოფს.\n- **ორგანოშემანარჩუნებელი და მინიმალურად ინვაზიური ოპერაციები**, რომლებიც მიმართულია **რეპროდუქციული ჯანმრთელობის შენარჩუნებაზე** და ცხოვრების ხარისხის გაუმჯობესებაზე.\n- **გინეკოლოგიური ენდოკრინოლოგია** და **პრევენციული მედიცინა** – ჰორმონული დისბალანსის დიაგნოსტიკა/მართვა, რისკფაქტორების შეფასება და დაავადებების დროული პრევენცია.\n\n**პროფესიული ხედვა და მიდგომა პაციენტთან**\n\nმჯერა, რომ მაღალი პროფესიონალიზმი და ადამიანური დამოკიდებულება ერთმანეთისგან განუყოფელია. სწორედ ამიტომ, ჩემს პრაქტიკაში განსაკუთრებულ ყურადღებას ვუთმობ პაციენტთან ღია კომუნიკაციას, ინფორმირებულობაზე დაფუძნებულ გადაწყვეტილებებს და მკურნალობის ყველა ეტაპზე ემოციურ მხარდაჭერას.",
+        "experience": [],
+        "education": [],
+        "hours": "პარასკევი 11:00–17:00"
+      },
+      "ru": {
+        "name": "Марика Отхозория",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/14mponn4qRfsWUfKwIB00aA02qfJVtKCUBgw4LuB.jpg",
+        "specialties": [
+          "Гинеколог",
+          "Онкогинеколог"
+        ],
+        "about": "миома матки, эндометриоз, киста яичника, эрозия шейки матки, бесплодие, нарушения менструального цикла, менопауза, ВПЧ, лабиопластика, лапароскопия и гистероскопия\n\nМарика Отхозория — высококвалифицированный хирург-гинеколог, чья непрерывная медицинская и операционная деятельность насчитывает 20-летнюю успешную историю. Широкий клинический опыт, накопленный за годы практики, а также приверженность принципам доказательной медицины делают её надёжным и заслуживающим доверия специалистом в области охраны женского здоровья.\n\n**Международная практика и опыт** Ключевой опорой профессионального развития врача является многолетний опыт, полученный за рубежом. С целью внедрения международных стандартов и освоения инновационных хирургических подходов она успешно работала в ведущих медицинских учреждениях разных стран:\n\n- **Израиль:** Практическая деятельность в области минимально инвазивной и эндоскопической хирургии с использованием ультрасовременных технологий.\n- **Россия:** Обширная клиническая практика в многопрофильных стационарах, хирургическое ведение сложных гинекологических патологий и масштабный операционный опыт.\n- **Украина:** Тесное сотрудничество с известными специалистами в области оперативной гинекологии и интеграция современных хирургических рекомендаций в повседневную практику.\n\n**Основные направления и компетенции**\n\n- Консервативное и хирургическое лечение полного спектра гинекологических патологий.\n- Современная эндоскопическая хирургия (лапароскопия, гистероскопия).\n- Органосохраняющие и минимально инвазивные операции, ориентированные на сохранение репродуктивного здоровья.\n- Гинекологическая эндокринология и профилактическая медицина.\n\n**Профессиональное видение**",
+        "experience": [],
+        "education": [],
+        "hours": "Пятница 11:00–17:00"
+      },
+      "en": {
+        "name": "Marika Otkhozoria",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/14mponn4qRfsWUfKwIB00aA02qfJVtKCUBgw4LuB.jpg",
+        "specialties": [
+          "Gynecologist",
+          "Gynecologic Oncologist"
+        ],
+        "about": "uterine fibroids, endometriosis, ovarian cysts, cervical erosion, infertility, menstrual disorders, menopause, HPV, labiaplasty, laparoscopy and hysteroscopy\n\nMarika Otkhozoria is a highly qualified surgeon-gynecologist whose continuous medical and surgical practice spans a successful 20-year history. Her extensive clinical experience accumulated over the years, along with her commitment to evidence-based medicine, makes her a trustworthy and reliable specialist in the field of women’s health care.\n\n**International practice and experience**\n\nThe main foundation of the doctor’s professional development is her many years of experience gained abroad. In order to implement international standards and master innovative surgical approaches, she has successfully worked in leading medical institutions of various countries:\n\n- **Israel:** Practical work in minimally invasive and endoscopic surgery, using ultra-modern technologies.\n- **Russia:** Extensive clinical practice in multidisciplinary hospitals, surgical management of complex gynecological pathologies, and large-scale operative experience.\n- **Ukraine:** Close collaboration with renowned specialists in operative gynecology and integration of modern surgical guidelines into everyday practice.\n\n**Main areas and competencies**\n\n- Conservative and surgical treatment of the full spectrum of gynecological pathologies.\n- Modern endoscopic surgery (laparoscopy, hysteroscopy).\n- Organ-preserving and minimally invasive surgeries focused on maintaining reproductive health.\n- Gynecological endocrinology and preventive medicine.\n\n**Professional vision**",
+        "experience": [],
+        "education": [],
+        "hours": "Friday 11:00–17:00"
+      }
+    }
+  },
+  {
+    "slug": "sofia-volckova",
+    "workplace_id": "53842dfe-9264-42a3-8c32-e2ba4bfd2a7f",
+    "doctor_key": "9627a06782f9d082",
+    "booking_mode": "slots",
+    "price_amount": 130,
+    "duration_minutes": 60,
+    "languages": [
+      "en",
+      "ru"
+    ],
+    "phone": null,
+    "branch": "რჩეული პეკინი",
+    "address": {
+      "en": "Pekini Avenue, 5",
+      "ru": "Проспект Пекина, 5",
+      "ka": "პეკინის გამზირი, 5"
+    },
+    "photo_url": "/images/doctors/sofia-volckova.png",
+    "locales": {
+      "ka": {
+        "name": "სოფია ვოლჩკოვა",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/AI2WXtpvnHT4Td8j05piLkzUYdoMZpsojhJhgh1N.png",
+        "specialties": [
+          "ნევროლოგი",
+          "თერაპევტი"
+        ],
+        "about": "ზურგის ტკივილი, თავის ტკივილი, სახის ტკივილი, თავბრუსხვევა, შფოთვა, დეპრესია, ძილის დარღვევები, მოძრაობისა და მგრძნობელობის დარღვევები\n\n2019 წელს წარჩინებით დავამთავრე ივანოვოს სახელმწიფო სამედიცინო უნივერსიტეტი „სამკურნალო საქმის“ სპეციალობით და გავიარე რეზიდენტურა ნევროლოგიაში მ. ფ. ვლადიმირსკის სახელობის მონიკიში.\n\nჩემი პროფესიული გზა მრავალფეროვანი და დატვირთული იყო: მორგის სანიტარიდან და მედდიდან პოლიკლინიკისა და ტელემედიცინის თერაპევტამდე, შემდეგ კი რეგიონული სისხლძარღვთა ცენტრის ნევროლოგამდე და კვლავ ტელემედიცინაში მუშაობამდე. ამ ყველაფერმა მომცა მნიშვნელოვანი გამოცდილება და საკუთარი ძალების რწმენა (რომ აღარაფერი ვთქვათ მაღალი სტრესგამძლეობაზე).\n\nმე ასევე ვარ მეხუთე თაობის ექიმი, ამიტომ ბევრი რამ ვისწავლე ჩემი მშობლებისგან, ხოლო კლინიკური აზროვნება, ალბათ, მემკვიდრეობით დამყვა.\n\nჩემს საქმიანობაში ვხელმძღვანელობ მტკიცებულებებზე დაფუძნებული მედიცინის პრინციპებით და პაციენტებთან პარტნიორული ურთიერთობის მოდელით. ჩემთვის მნიშვნელოვანია, რომ თითოეულმა პაციენტმა თავი იგრძნოს კომფორტულად და თავდაჯერებულად.",
+        "experience": [],
+        "education": [
+          "2019 — 2021: ორდინატურა ნევროლოგიაში — МОНИКИ им. М. Ф. Владимирского, მოსკოვი",
+          "2013 — 2019: სამკურნალო საქმე (წარჩინებით) — ივანოვოს სახელმწიფო სამედიცინო აკადემია, ივანოვო"
+        ],
+        "hours": "ოთხშაბათი 10:00–14:00; ხუთშაბათი 13:00–17:00"
+      },
+      "ru": {
+        "name": "София Волчкова",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/AI2WXtpvnHT4Td8j05piLkzUYdoMZpsojhJhgh1N.png",
+        "specialties": [
+          "Невролог",
+          "Терапевт"
+        ],
+        "about": "Взрослые: боль в спине, головная боль, лицевая боль, головокружения, тревога, апатия, нарушения сна, когнитивные расстройства, нарушения движений и чувствительности. Прием детей не веду.\n\nОкончила с отличием ИвГМА в 2019 году по специальности «лечебное дело» и ординатуру в МОНИКИ им. М. Ф. Владимирского по специальности «неврология».\n\nМой профессиональный путь был насыщенным и разнообразным: от санитарки морга и медсестры до терапевта в поликлинике и телемедицине, а затем невролога в региональном сосудистом центре и снова в телемедицине. Это позволило мне накопить ценный опыт и уверенность в своих силах (не говоря о железной стрессоустойчивости).\n\nЕще я врач в 5 поколении, так что многому училась у родителей, а клиническое мышление мне наверное досталось по наследству.\n\nВ своей работе я придерживаюсь принципов доказательной медицины и партнерской модели взаимодействия с пациентами. Для меня важно, чтобы каждый пациент чувствовал себя комфортно и уверенно",
+        "experience": [],
+        "education": [
+          "2019 — 2021: Ординатура по неврологии — МОНИКИ им. М. Ф. Владимирского, Москва",
+          "2013 — 2019: Лечебное дело (диплом с отличием) — Ивановская государственная медицинская академия, Иваново"
+        ],
+        "hours": "Среда 10:00–14:00; Четверг 13:00–17:00"
+      },
+      "en": {
+        "name": "Sofiia Volchkova",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/AI2WXtpvnHT4Td8j05piLkzUYdoMZpsojhJhgh1N.png",
+        "specialties": [
+          "Neurologist",
+          "General practitioner"
+        ],
+        "about": "Adults only: back pain, headache, facial pain, dizziness, anxiety, apathy, sleep disorders, cognitive impairment, movement and sensory disorders\n\nI graduated with honors from Ivanovo State Medical University in 2019 with a degree in General Medicine and completed my residency in Neurology at MONIKI named after M. F. Vladimirsky.\n\nMy professional path has been rich and diverse: from working as a morgue orderly and a nurse to becoming a general practitioner in a clinic and telemedicine, and later a neurologist at a regional vascular center, followed again by telemedicine. This allowed me to gain valuable experience and confidence in my abilities (not to mention strong stress resilience).\n\nI am also a fifth-generation physician, so I learned a great deal from my parents, and I believe my clinical thinking may have been inherited (joking)\n\nIn my work, I follow the principles of evidence-based medicine and a partnership model of interaction with patients. It is important to me that every patient feels comfortable and confident.",
+        "experience": [],
+        "education": [
+          "2019 — 2021: Residency in Neurology — Vladimirsky Moscow Regional Research and Clinical Institute (MONIKI), Moscow",
+          "2013 — 2019: General Medicine (with honours) — Ivanovo State Medical Academy, Ivanovo"
+        ],
+        "hours": "Wednesday 10:00–14:00; Thursday 13:00–17:00"
+      }
+    }
+  },
+  {
+    "slug": "khatuna-loladze",
+    "workplace_id": "0bf41722-3827-4e5c-bac8-6d771416a555",
+    "doctor_key": "8e41a7e8740dcefe",
+    "booking_mode": "slots",
+    "price_amount": 130,
+    "duration_minutes": 30,
+    "languages": [
+      "ka"
+    ],
+    "phone": null,
+    "branch": "რჩეული პეკინი",
+    "address": {
+      "en": "Pekini Avenue, 5",
+      "ru": "Проспект Пекина, 5",
+      "ka": "პეკინის გამზირი, 5"
+    },
+    "photo_url": "/images/doctors/khatuna-loladze.jpg",
+    "locales": {
+      "ka": {
+        "name": "ხათუნა ლოლაძე",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/Dlbi9wZYd9ZHBLw2EhfV4FF7sIJjHeN5mKzmzweu.jpg",
+        "specialties": [
+          "პედიატრი"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": "ოთხშაბათი 13:00–15:00"
+      },
+      "ru": {
+        "name": "Хатуна Лоладзе",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/Dlbi9wZYd9ZHBLw2EhfV4FF7sIJjHeN5mKzmzweu.jpg",
+        "specialties": [
+          "Педиатр"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": "Среда 13:00–15:00"
+      },
+      "en": {
+        "name": "Khatuna Loladze",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/Dlbi9wZYd9ZHBLw2EhfV4FF7sIJjHeN5mKzmzweu.jpg",
+        "specialties": [
+          "Pediatrician"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": "Wednesday 13:00–15:00"
+      }
+    }
+  },
+  {
+    "slug": "alla-burenko",
+    "workplace_id": "86486408-4214-4eac-85d4-d0654cb54797",
+    "doctor_key": "f8aa38616009b4bd",
+    "booking_mode": "slots",
+    "price_amount": 130,
+    "duration_minutes": 30,
+    "languages": [
+      "ru"
+    ],
+    "phone": null,
+    "branch": "რჩეული პეკინი",
+    "address": {
+      "en": "Pekini Avenue, 5",
+      "ru": "Проспект Пекина, 5",
+      "ka": "პეკინის გამზირი, 5"
+    },
+    "photo_url": "/images/doctors/alla-burenko.jpg",
+    "locales": {
+      "ka": {
+        "name": "ალლა ბურენკო",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/janVGXClDHlqpJQWzZxplYH6f4Rupt62zKLhsWNr.jpg",
+        "specialties": [
+          "გინეკოლოგი"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": "სამშაბათი 11:00–14:00"
+      },
+      "ru": {
+        "name": "Алла Буренко",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/janVGXClDHlqpJQWzZxplYH6f4Rupt62zKLhsWNr.jpg",
+        "specialties": [
+          "Гинеколог"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": "Вторник 11:00–14:00"
+      },
+      "en": {
+        "name": "Alla Burenko",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/janVGXClDHlqpJQWzZxplYH6f4Rupt62zKLhsWNr.jpg",
+        "specialties": [
+          "Gynecologist"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": "Tuesday 11:00–14:00"
+      }
+    }
+  },
+  {
+    "slug": "nana-sekhniashvili",
+    "workplace_id": "eceafd74-a49c-448b-b46a-30dc189584a7",
+    "doctor_key": "e9e17a5e310fac8b",
+    "booking_mode": "phone",
+    "price_amount": 100,
+    "duration_minutes": 30,
+    "languages": [
+      "ka"
+    ],
+    "phone": "+995551066066",
+    "branch": "რჩეული პეკინი",
+    "address": {
+      "en": "Pekini Avenue, 5",
+      "ru": "Проспект Пекина, 5",
+      "ka": "პეკინის გამზირი, 5"
+    },
+    "photo_url": "",
+    "locales": {
+      "ka": {
+        "name": "ნანა სეხნიაშვილი",
+        "photo_url": "",
+        "specialties": [
+          "დერმატოლოგი",
+          "ვენეროლოგი"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": ""
+      },
+      "ru": {
+        "name": "Нана Сехниашвили",
+        "photo_url": "",
+        "specialties": [
+          "Дерматолог",
+          "Венеролог"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": ""
+      },
+      "en": {
+        "name": "Nana Sekhniashvili",
+        "photo_url": "",
+        "specialties": [
+          "Dermatologist",
+          "Venereologist"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": ""
+      }
+    }
+  },
+  {
+    "slug": "dimitri-siomin",
+    "workplace_id": "f66928f3-4565-4242-b997-e9bf40b475ca",
+    "doctor_key": "79a18d5b2b765083",
+    "booking_mode": "slots",
+    "price_amount": 150,
+    "duration_minutes": 60,
+    "languages": [
+      "ru"
+    ],
+    "phone": null,
+    "branch": "რჩეული პეკინი",
+    "address": {
+      "en": "Pekini Avenue, 5",
+      "ru": "Проспект Пекина, 5",
+      "ka": "პეკინის გამზირი, 5"
+    },
+    "photo_url": "/images/doctors/dimitri-siomin.webp",
+    "locales": {
+      "ka": {
+        "name": "დმიტრი სემინი",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/Q7a8DdyaqFoFaXLPigPb3hHIJMggczGy7ZjDNwLP.webp",
+        "specialties": [
+          "პედიატრი"
+        ],
+        "about": "**Дмитрий Семин — педиатр**\n\nВ 2017 году окончил РНИМУ им. Н. И. Пирогова в Москве по специальности «Педиатрия».\n\n- 2018 — Городская поликлиника № 103, Москва.\n- 2018–2019 — клиника «Семейный Доктор», Москва.\n- 2020–2022 — клиника «ДокДети», Москва.\n- С 2022 года — педиатрическая практика в Тбилиси, Грузия.\n- Сейчас принимаю в клинике Rcheuli Medical.\n\nВ своей работе придерживаюсь принципов доказательной медицины. Помогаю родителям разобраться в вопросах здоровья, развития, профилактики и лечения заболеваний у детей.\n\n**Провожу очные консультации в Тбилиси и онлайн-консультации по вопросам педиатрии.**",
+        "experience": [
+          "2022 — დღემდე: პედიატრი — თბილისი",
+          "დღემდე: პედიატრი — Rcheuli Medical, თბილისი",
+          "2020 — 2022: პედიატრი — Клиника «ДокДети», მოსკოვი",
+          "2018 — 2019: პედიატრი — Клиника «Семейный доктор», მოსკოვი",
+          "2018: პედიატრი — ქალაქის პოლიკლინიკა №103, მოსკოვი"
+        ],
+        "education": [
+          "2017: პედიატრია — ნ. ი. პიროგოვის სახელობის რუსეთის ეროვნული კვლევითი სამედიცინო უნივერსიტეტი, მოსკოვი"
+        ],
+        "hours": "ორშაბათი, სამშაბათი, ხუთშაბათი, შაბათი 10:00–15:00"
+      },
+      "ru": {
+        "name": "Дмитрий Семин",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/Q7a8DdyaqFoFaXLPigPb3hHIJMggczGy7ZjDNwLP.webp",
+        "specialties": [
+          "Педиатр"
+        ],
+        "about": "**Дмитрий Семин — педиатр**\n\nВ 2017 году окончил РНИМУ им. Н. И. Пирогова в Москве по специальности «Педиатрия».\n\n- 2018 — Городская поликлиника № 103, Москва.\n- 2018–2019 — клиника «Семейный Доктор», Москва.\n- 2020–2022 — клиника «ДокДети», Москва.\n- С 2022 года — педиатрическая практика в Тбилиси, Грузия.\n- Сейчас принимаю в клинике Rcheuli Medical.\n\nВ своей работе придерживаюсь принципов доказательной медицины. Помогаю родителям разобраться в вопросах здоровья, развития, профилактики и лечения заболеваний у детей.\n\n**Провожу очные консультации в Тбилиси и онлайн-консультации по вопросам педиатрии.**",
+        "experience": [
+          "2022 — сейчас: Врач-педиатр — Тбилиси",
+          "сейчас: Врач-педиатр — Rcheuli Medical, Тбилиси",
+          "2020 — 2022: Врач-педиатр — Клиника «ДокДети», Москва",
+          "2018 — 2019: Врач-педиатр — Клиника «Семейный доктор», Москва",
+          "2018: Врач-педиатр — Городская поликлиника № 103, Москва"
+        ],
+        "education": [
+          "2017: Педиатрия — Российский национальный исследовательский медицинский университет им. Н. И. Пирогова, Москва"
+        ],
+        "hours": "Понедельник, Вторник, Четверг, Суббота 10:00–15:00"
+      },
+      "en": {
+        "name": "Dmitry Semin",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/Q7a8DdyaqFoFaXLPigPb3hHIJMggczGy7ZjDNwLP.webp",
+        "specialties": [
+          "Pediatrician"
+        ],
+        "about": "**Дмитрий Семин — педиатр**\n\nВ 2017 году окончил РНИМУ им. Н. И. Пирогова в Москве по специальности «Педиатрия».\n\n- 2018 — Городская поликлиника № 103, Москва.\n- 2018–2019 — клиника «Семейный Доктор», Москва.\n- 2020–2022 — клиника «ДокДети», Москва.\n- С 2022 года — педиатрическая практика в Тбилиси, Грузия.\n- Сейчас принимаю в клинике Rcheuli Medical.\n\nВ своей работе придерживаюсь принципов доказательной медицины. Помогаю родителям разобраться в вопросах здоровья, развития, профилактики и лечения заболеваний у детей.\n\n**Провожу очные консультации в Тбилиси и онлайн-консультации по вопросам педиатрии.**",
+        "experience": [
+          "2022 — present: Paediatrician — Tbilisi",
+          "present: Paediatrician — Rcheuli Medical, Tbilisi",
+          "2020 — 2022: Paediatrician — DocDeti Clinic, Moscow",
+          "2018 — 2019: Paediatrician — Semeyny Doktor Clinic, Moscow",
+          "2018: Paediatrician — City Polyclinic No. 103, Moscow"
+        ],
+        "education": [
+          "2017: Paediatrics — Pirogov Russian National Research Medical University, Moscow"
+        ],
+        "hours": "Monday, Tuesday, Thursday, Saturday 10:00–15:00"
+      }
+    }
+  },
+  {
+    "slug": "nikoloz-cheishvili",
+    "workplace_id": "3b5fd246-3c5e-4e90-bcf7-ee6cf5d638ca",
+    "doctor_key": "497cfa0c42e3ca71",
+    "booking_mode": "slots",
+    "price_amount": 130,
+    "duration_minutes": 30,
+    "languages": [
+      "en",
+      "ru",
+      "ka"
+    ],
+    "phone": null,
+    "branch": "რჩეული პეკინი",
+    "address": {
+      "en": "Pekini Avenue, 5",
+      "ru": "Проспект Пекина, 5",
+      "ka": "პეკინის გამზირი, 5"
+    },
+    "photo_url": "/images/doctors/nikoloz-cheishvili.webp",
+    "locales": {
+      "ka": {
+        "name": "ნიკოლოზ ჭეიშვილი",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/wY12Zr0xMXTXuvvyXjNzFVnsernywqoG2bzoV8vy.webp",
+        "specialties": [
+          "ოტორინოლარინგოლოგი"
+        ],
+        "about": "ვმკურნალობ ყელ- ყურ- ცხვირის დაავადებებს,როგორც კონსერვატიულად ასევე ქირურგიულად საჭიროების შემთხვევაში.ვმუშაობ ცხვირის პლასტიკებზეც 👃\n Rhinology, Sinus Surgery, Septoplasty, Tonsillectomy. Rhinoplasty\n\n**განათლება**\n\n**2014–2017 | სარეზიდენტო პროგრამა**ყელ-ყურ-ცხვირის სნეულებათა ეროვნული ცენტრი / ჯაფარიძე-ქევანიშვილის კლინიკა სპეციალობა: **ოტორინოლარინგოლოგია**\n\n**2007–2013 | თბილისის სახელმწიფო სამედიცინო უნივერსიტეტი** მედიცინის ფაკულტეტი კვალიფიკაცია: **დიპლომირებული მედიკოსი2013 | თბილისის სახელმწიფო სამედიცინო უნივერსიტეტიაკადემიური ხარისხი: დიპლომირებული მედიკოსი2016–2022 | სასწრაფო სიტუაციების კოორდინაციისა და გადაუდებელი დახმარების ცენტრი2013–2015 | კატასტროფის მედიცინის ცენტრი „მედლაიფი“უმცროსი ექიმი2009–2012 | თბილისის რესპუბლიკური საავადმყოფოგადაუდებელი მედიცინის დეპარტამენტიპროფესიული კვალიფიკაცია2019 | სახელმწიფო სერტიფიკატისპეციალობა: ოტორინოლარინგოლოგია**",
+        "experience": [
+          "2016 — 2022: ექიმი — საგანგებო სიტუაციების კოორდინაციისა და გადაუდებელი დახმარების ცენტრი, თბილისი",
+          "2009 — 2012: ექთანი, გადაუდებელი მედიცინის დეპარტამენტი — თბილისის რესპუბლიკური საავადმყოფო, თბილისი"
+        ],
+        "education": [
+          "2019: სახელმწიფო სერტიფიკატი ოტორინოლარინგოლოგიაში — საქართველო (კურსი, კვალიფიკაციის ამაღლება)",
+          "2014 — 2017: რეზიდენტურა ოტორინოლარინგოლოგიაში — ყელ-ყურ-ცხვირის სნეულებათა ეროვნული ცენტრი / ჯაფარიძე-ქევანიშვილის კლინიკა, თბილისი",
+          "2007 — 2013: მედიცინის ფაკულტეტი, დიპლომირებული მედიკოსი — თბილისის სახელმწიფო სამედიცინო უნივერსიტეტი, თბილისი"
+        ],
+        "hours": "ორშაბათი 16:00–17:00"
+      },
+      "ru": {
+        "name": "Николоз Чеишвили",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/wY12Zr0xMXTXuvvyXjNzFVnsernywqoG2bzoV8vy.webp",
+        "specialties": [
+          "Оториноларинголог (ЛОР)"
+        ],
+        "about": "ვმკურნალობ ყელ- ყურ- ცხვირის დაავადებებს,როგორც კონსერვატიულად ასევე ქირურგიულად საჭიროების შემთხვევაში.ვმუშაობ ცხვირის პლასტიკებზეც 👃\n Rhinology, Sinus Surgery, Septoplasty, Tonsillectomy. Rhinoplasty\n\n**Образование**\n\n**2015–2017 | Резидентура**Национальный центр заболеваний уха, горла и носа / клиника Джапаридзе-КеванишвилиСпециальность: **оториноларингология (ЛОР)**\n\n**2007–2013 | Тбилисский государственный медицинский университет**Медицинский факультетКвалификация: **врач**",
+        "experience": [
+          "2016 — 2022: Врач — Центр координации чрезвычайных ситуаций и неотложной помощи, Тбилиси",
+          "2009 — 2012: Медицинская сестра / медицинский брат, отделение неотложной медицины — Тбилисская республиканская больница, Тбилиси"
+        ],
+        "education": [
+          "2019: Государственный сертификат по оториноларингологии — Грузия (Курс, повышение квалификации)",
+          "2014 — 2017: Резидентура по оториноларингологии — Национальный центр заболеваний уха, горла и носа / клиника Джапаридзе-Кеванишвили, Тбилиси",
+          "2007 — 2013: Медицинский факультет, квалификация: врач — Тбилисский государственный медицинский университет, Тбилиси"
+        ],
+        "hours": "Понедельник 16:00–17:00"
+      },
+      "en": {
+        "name": "Nikoloz Cheishvili",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/wY12Zr0xMXTXuvvyXjNzFVnsernywqoG2bzoV8vy.webp",
+        "specialties": [
+          "Otolaryngologist (ENT)"
+        ],
+        "about": "ვმკურნალობ ყელ- ყურ- ცხვირის დაავადებებს,როგორც კონსერვატიულად ასევე ქირურგიულად საჭიროების შემთხვევაში.ვმუშაობ ცხვირის პლასტიკებზეც 👃\n Rhinology, Sinus Surgery, Septoplasty, Tonsillectomy. Rhinoplasty\n\n**Education**\n\n**2014–2017 | Residency Program**National Center for Otorhinolaryngology / Japaridze-Kevanishvili ClinicSpecialty: **Otorhinolaryngology (ENT)**\n\n**2007–2013 | Tbilisi State Medical University**Faculty of MedicineQualification: **Medical Doctor**",
+        "experience": [
+          "2016 — 2022: Doctor — Emergency Situations Coordination and Urgent Assistance Centre, Tbilisi",
+          "2009 — 2012: Nurse, Emergency Medicine Department — Tbilisi Republican Hospital, Tbilisi"
+        ],
+        "education": [
+          "2019: State certificate in Otorhinolaryngology — Georgia (Course or training)",
+          "2014 — 2017: Residency in Otorhinolaryngology — National Centre for Otorhinolaryngology / Japaridze-Kevanishvili Clinic, Tbilisi",
+          "2007 — 2013: Faculty of Medicine, Medical Doctor (MD) — Tbilisi State Medical University, Tbilisi"
+        ],
+        "hours": "Monday 16:00–17:00"
+      }
+    }
+  },
+  {
+    "slug": "sopo-menmanishvili",
+    "workplace_id": "2995313d-4845-4a09-afeb-4cfd5117e291",
+    "doctor_key": "46c2b89125f1d91c",
+    "booking_mode": "slots",
+    "price_amount": 100,
+    "duration_minutes": 30,
+    "languages": [
+      "en",
+      "ru",
+      "ka"
+    ],
+    "phone": null,
+    "branch": "Rcheuli Pekini",
+    "address": {
+      "en": "Pekini Avenue, 5",
+      "ru": "Проспект Пекина, 5",
+      "ka": "პეკინის გამზირი, 5"
+    },
+    "photo_url": "",
+    "locales": {
+      "ka": {
+        "name": "სოფო მერმანიშვილი",
+        "photo_url": "",
+        "specialties": [
+          "რადიოლოგი"
+        ],
+        "about": "ულტრაბგერითი კვლევა - არაინვაზიური, ხელმისაწვდომი და სწრაფი კვლევაა, რომელიც გვაძლევს საშუალებას, დროულად მოვახდინოთ სხვადასხვა ორგანული პათოლოგიების დიაგნოსტირება.\n\nექიმი რადიოლოგი (ულტრაბგერის მიმართულებით)",
+        "experience": [],
+        "education": [],
+        "hours": "ოთხშაბათი 11:00–16:00"
+      },
+      "ru": {
+        "name": "Софо Мерманишвили",
+        "photo_url": "",
+        "specialties": [
+          "Радиолог"
+        ],
+        "about": "ულტრაბგერითი კვლევა - არაინვაზიური, ხელმისაწვდომი და სწრაფი კვლევაა, რომელიც გვაძლევს საშუალებას, დროულად მოვახდინოთ სხვადასხვა ორგანული პათოლოგიების დიაგნოსტირება.\n\nექიმი რადიოლოგი (ულტრაბგერის მიმართულებით)",
+        "experience": [],
+        "education": [],
+        "hours": "Среда 11:00–16:00"
+      },
+      "en": {
+        "name": "Sofo Mermanishvili",
+        "photo_url": "",
+        "specialties": [
+          "Radiologist"
+        ],
+        "about": "ულტრაბგერითი კვლევა - არაინვაზიური, ხელმისაწვდომი და სწრაფი კვლევაა, რომელიც გვაძლევს საშუალებას, დროულად მოვახდინოთ სხვადასხვა ორგანული პათოლოგიების დიაგნოსტირება.\n\nექიმი რადიოლოგი (ულტრაბგერის მიმართულებით)",
+        "experience": [],
+        "education": [],
+        "hours": "Wednesday 11:00–16:00"
+      }
+    }
+  },
+  {
+    "slug": "tinatin-meshveliani",
+    "workplace_id": "13272431-2a19-42e3-b3d5-acd0dfad0f0f",
+    "doctor_key": "653970337d9feb82",
+    "booking_mode": "phone",
+    "price_amount": 100,
+    "duration_minutes": 30,
+    "languages": [
+      "ka"
+    ],
+    "phone": "+995551066066",
+    "branch": "Rcheuli Pekini",
+    "address": {
+      "en": "Pekini Avenue, 5",
+      "ru": "Проспект Пекина, 5",
+      "ka": "პეკინის გამზირი, 5"
+    },
+    "photo_url": "",
+    "locales": {
+      "ka": {
+        "name": "თინათინ მეშველიანი",
+        "photo_url": "",
+        "specialties": [
+          "რადიოლოგი"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": ""
+      },
+      "ru": {
+        "name": "Тинатин Мешвелиани",
+        "photo_url": "",
+        "specialties": [
+          "Радиолог"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": ""
+      },
+      "en": {
+        "name": "Tinatin Meshveliani",
+        "photo_url": "",
+        "specialties": [
+          "Radiologist"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": ""
+      }
+    }
+  },
+  {
+    "slug": "levan-gulua",
+    "workplace_id": "daf42618-17ac-4099-8372-2344817c8539",
+    "doctor_key": "0d578efd1098f8ac",
+    "booking_mode": "slots",
+    "price_amount": 100,
+    "duration_minutes": 30,
+    "languages": [
+      "ka"
+    ],
+    "phone": null,
+    "branch": "რჩეული პეკინი",
+    "address": {
+      "en": "Pekini Avenue, 5",
+      "ru": "Проспект Пекина, 5",
+      "ka": "პეკინის გამზირი, 5"
+    },
+    "photo_url": "/images/doctors/levan-gulua.jpg",
+    "locales": {
+      "ka": {
+        "name": "ლევან გულუა",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/RfhtqVIQXQuXikVWu0SFfVTb86CVNOnN65JhST76.jpg",
+        "specialties": [
+          "რბილი ქსოვილების ქირურგი"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": "ხუთშაბათი 12:00–15:00"
+      },
+      "ru": {
+        "name": "Леван Гулуа",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/RfhtqVIQXQuXikVWu0SFfVTb86CVNOnN65JhST76.jpg",
+        "specialties": [
+          "Хирург мягких тканей"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": "Четверг 12:00–15:00"
+      },
+      "en": {
+        "name": "Levan Gulua",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/RfhtqVIQXQuXikVWu0SFfVTb86CVNOnN65JhST76.jpg",
+        "specialties": [
+          "Soft tissue surgeon"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": "Thursday 12:00–15:00"
+      }
+    }
+  },
+  {
+    "slug": "vakhtang-arganashvili",
+    "workplace_id": "f18460bc-c44b-4b7b-99c1-a45c0bc2430a",
+    "doctor_key": "1a187a7623205800",
+    "booking_mode": "slots",
+    "price_amount": 100,
+    "duration_minutes": 30,
+    "languages": [
+      "ka"
+    ],
+    "phone": null,
+    "branch": "Rcheuli Pekini",
+    "address": {
+      "en": "Pekini Avenue, 5",
+      "ru": "Проспект Пекина, 5",
+      "ka": "პეკინის გამზირი, 5"
+    },
+    "photo_url": "",
+    "locales": {
+      "ka": {
+        "name": "ვახტანგ არგანაშვილი",
+        "photo_url": "",
+        "specialties": [
+          "ანგიოლოგი"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": "შაბათი 11:00–14:00"
+      },
+      "ru": {
+        "name": "Вахтанг Арганашвили",
+        "photo_url": "",
+        "specialties": [
+          "Ангиолог"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": "Суббота 11:00–14:00"
+      },
+      "en": {
+        "name": "Vakhtang Arganashvili",
+        "photo_url": "",
+        "specialties": [
+          "Angiologist"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": "Saturday 11:00–14:00"
+      }
+    }
+  },
+  {
+    "slug": "temur-kvelidze",
+    "workplace_id": "c133ac15-8b19-48a9-9ce7-45071b9968c6",
+    "doctor_key": "729d85e007b9fdf2",
+    "booking_mode": "slots",
+    "price_amount": 100,
+    "duration_minutes": 30,
+    "languages": [
+      "ka"
+    ],
+    "phone": null,
+    "branch": "რჩეული პეკინი",
+    "address": {
+      "en": "Pekini Avenue, 5",
+      "ru": "Проспект Пекина, 5",
+      "ka": "პეკინის გამზირი, 5"
+    },
+    "photo_url": "/images/doctors/temur-kvelidze.webp",
+    "locales": {
+      "ka": {
+        "name": "თემურ ქველიძე",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/p7OC0kTao0IRLS56ewOFVPqnDIzAZzfsK04XISLE.webp",
+        "specialties": [
+          "გასტროენტეროლოგი"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": "სამშაბათი 16:00–17:30"
+      },
+      "ru": {
+        "name": "Темур Квелидзе",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/p7OC0kTao0IRLS56ewOFVPqnDIzAZzfsK04XISLE.webp",
+        "specialties": [
+          "Гастроэнтеролог"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": "Вторник 16:00–17:30"
+      },
+      "en": {
+        "name": "Temur Qvelidze",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/p7OC0kTao0IRLS56ewOFVPqnDIzAZzfsK04XISLE.webp",
+        "specialties": [
+          "Gastroenterologist"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": "Tuesday 16:00–17:30"
+      }
+    }
+  },
+  {
+    "slug": "guga-mdzinarashvili",
+    "workplace_id": "be04d49b-f660-4924-aae7-1e9e3cf188a3",
+    "doctor_key": "41b6b5f22b350758",
+    "booking_mode": "request",
+    "price_amount": 100,
+    "duration_minutes": 30,
+    "languages": [
+      "ka"
+    ],
+    "phone": null,
+    "branch": "რჩეული პეკინი",
+    "address": {
+      "en": "Pekini Avenue, 5",
+      "ru": "Проспект Пекина, 5",
+      "ka": "პეკინის გამზირი, 5"
+    },
+    "photo_url": "/images/doctors/guga-mdzinarashvili.jpg",
+    "locales": {
+      "ka": {
+        "name": "გუგა მძინარაშვილი",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/LjC4ao9r2sKlXb4CXeyGhB9SXGSltdJ2e6wFn69Y.jpg",
+        "specialties": [
+          "მამოლოგი"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": ""
+      },
+      "ru": {
+        "name": "Гуга Мдзинарашвили",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/LjC4ao9r2sKlXb4CXeyGhB9SXGSltdJ2e6wFn69Y.jpg",
+        "specialties": [
+          "Маммолог"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": ""
+      },
+      "en": {
+        "name": "Guga Mdzinarashvili",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/LjC4ao9r2sKlXb4CXeyGhB9SXGSltdJ2e6wFn69Y.jpg",
+        "specialties": [
+          "Mammologist"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": ""
+      }
+    }
+  },
+  {
+    "slug": "teona-zaridze",
+    "workplace_id": "c119ba40-e5ef-44ff-8e1c-f5b0842986ac",
+    "doctor_key": "c33a934c94046dc7",
+    "booking_mode": "slots",
+    "price_amount": 100,
+    "duration_minutes": 30,
+    "languages": [
+      "ka"
+    ],
+    "phone": null,
+    "branch": "რჩეული პეკინი",
+    "address": {
+      "en": "Pekini Avenue, 5",
+      "ru": "Проспект Пекина, 5",
+      "ka": "პეკინის გამზირი, 5"
+    },
+    "photo_url": "/images/doctors/teona-zaridze.jpg",
+    "locales": {
+      "ka": {
+        "name": "თეონა ზარიძე",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/GwOZf6XNJj7kJ45HMErQQnIzQPwYezabPmEE2Swl.jpg",
+        "specialties": [
+          "ნევროლოგი"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": "ხუთშაბათი 16:00–17:30"
+      },
+      "ru": {
+        "name": "Теона Заридзе",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/GwOZf6XNJj7kJ45HMErQQnIzQPwYezabPmEE2Swl.jpg",
+        "specialties": [
+          "Невролог"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": "Четверг 16:00–17:30"
+      },
+      "en": {
+        "name": "Teona Zaridze",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/GwOZf6XNJj7kJ45HMErQQnIzQPwYezabPmEE2Swl.jpg",
+        "specialties": [
+          "Neurologist"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": "Thursday 16:00–17:30"
+      }
+    }
+  },
+  {
+    "slug": "dimitri-balievi",
+    "workplace_id": "ae3e1003-a306-43d2-b975-2903302c5f1e",
+    "doctor_key": "57309f2b225bb8b7",
+    "booking_mode": "slots",
+    "price_amount": 140,
+    "duration_minutes": 30,
+    "languages": [
+      "ka",
+      "en",
+      "ru",
+      "uk"
+    ],
+    "phone": null,
+    "branch": "რჩეული პეკინი",
+    "address": {
+      "en": "Pekini Avenue, 5",
+      "ru": "Проспект Пекина, 5",
+      "ka": "პეკინის გამზირი, 5"
+    },
+    "photo_url": "/images/doctors/dimitri-balievi.webp",
+    "locales": {
+      "ka": {
+        "name": "დიმიტრი ბალიევი",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/qWC1xe9gvdEiMmbZn6JjkijApwzi2WSnZsX1buDn.webp",
+        "specialties": [
+          "ონკოდერმატოლოგი",
+          "ონკოქირურგი"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": "ოთხშაბათი, შაბათი 11:00–15:00"
+      },
+      "ru": {
+        "name": "Дмитрий Балиев",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/qWC1xe9gvdEiMmbZn6JjkijApwzi2WSnZsX1buDn.webp",
+        "specialties": [
+          "Онкодерматолог",
+          "Онкохирург"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": "Среда, Суббота 11:00–15:00"
+      },
+      "en": {
+        "name": "Dmitry Baliev",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/qWC1xe9gvdEiMmbZn6JjkijApwzi2WSnZsX1buDn.webp",
+        "specialties": [
+          "Oncodermatologist",
+          "Oncologic Surgeon"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": "Wednesday, Saturday 11:00–15:00"
+      }
+    }
+  },
+  {
+    "slug": "margarita-zaharevic",
+    "workplace_id": "81136ec3-89c1-4401-906c-edf1ee1ab05c",
+    "doctor_key": "3cc917bcd33aab18",
+    "booking_mode": "slots",
+    "price_amount": 150,
+    "duration_minutes": 60,
+    "languages": [
+      "pl",
+      "ru"
+    ],
+    "phone": null,
+    "branch": "რჩეული პეკინი",
+    "address": {
+      "en": "Pekini Avenue, 5",
+      "ru": "Проспект Пекина, 5",
+      "ka": "პეკინის გამზირი, 5"
+    },
+    "photo_url": "/images/doctors/margarita-zaharevic.webp",
+    "locales": {
+      "ka": {
+        "name": "მარგარიტა ზახარევიჩ",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/CxIXu49c2hCpTVMv98b41KJasfbrNWgPwdiTtYqm.webp",
+        "specialties": [
+          "პედიატრი",
+          "ბავშვის ჰემატოლოგი"
+        ],
+        "about": "**განათლება**\n\n**2007–2013 | ბელარუსის სახელმწიფო სამედიცინო უნივერსიტეტი**\nმინსკი, ბელარუსი\nსპეციალობა: **ექიმი**\nსწავლის ხანგრძლივობა: 6 წელი\n\n**2013–2014 | ბავშვთა ონკოლოგიის, ჰემატოლოგიისა და იმუნოლოგიის რესპუბლიკური სამეცნიერო-პრაქტიკული ცენტრი**\nბოროვლიანები, ბელარუსი\n**ინტერნატურა პედიატრიაში**\nხანგრძლივობა: 1 წელი\n\n**2014 | ბელარუსის დიპლომისშემდგომი სამედიცინო განათლების აკადემია**\nმინსკი, ბელარუსი\n**ჰემატოლოგიის სპეციალიზებული სასწავლო კურსი**\nხანგრძლივობა: 4 თვე\n\n**2017–2024 | ბელარუსის სახელმწიფო სამედიცინო უნივერსიტეტი, ბავშვთა ინფექციური დაავადებების კათედრა**\nმინსკი, ბელარუსი\n**ასპირანტურა სპეციალობით „ინფექციური დაავადებები“**",
+        "experience": [
+          "2024 — დღემდე: პედიატრი — სამედიცინო ცენტრი Rcheuli Medical, თბილისი",
+          "2023 — 2024: პედიატრი — სამედიცინო ცენტრი IMC, თბილისი",
+          "2020 — 2021: პედიატრი — მინსკის ბავშვთა ინფექციური კლინიკური საავადმყოფო, მინსკი, ბელარუსი",
+          "2016 — 2020: ჰემატოლოგი — ბავშვთა ონკოლოგიის, ჰემატოლოგიისა და იმუნოლოგიის რესპუბლიკური სამეცნიერო-პრაქტიკული ცენტრი, ბოროვლიანი, ბელარუსი",
+          "2014 — 2016: პედიატრი — ბავშვთა ონკოლოგიის, ჰემატოლოგიისა და იმუნოლოგიის რესპუბლიკური სამეცნიერო-პრაქტიკული ცენტრი, ბოროვლიანი, ბელარუსი",
+          "2013 — 2014: ექიმი-ინტერნი — ბავშვთა ონკოლოგიის, ჰემატოლოგიისა და იმუნოლოგიის რესპუბლიკური სამეცნიერო-პრაქტიკული ცენტრი, ბოროვლიანი, ბელარუსი",
+          "2012 — 2013: ექთანი — ბავშვთა ონკოლოგიის, ჰემატოლოგიისა და იმუნოლოგიის რესპუბლიკური სამეცნიერო-პრაქტიკული ცენტრი, ბოროვლიანი, ბელარუსი"
+        ],
+        "education": [
+          "2026: „რძის 50 ელფერი“ — კურსი პრაქტიკოსი ექიმებისთვის (ძუძუთი კვების კონსულტანტი) — მინსკი, ბელარუსი (კურსი, კვალიფიკაციის ამაღლება)",
+          "2026: „ევსტაქის მილის დისფუნქციები, ოტიტები და საფეთქელ-ქვედა ყბის სახსრის პათოლოგიები“ — Українська платформа дистанційного навчання лікарів (კურსი, კვალიფიკაციის ამაღლება)",
+          "2025: „სიცოცხლის პირველი წლის ბავშვის მიღება“ — Школа Сергея Бутрия (კურსი, კვალიფიკაციის ამაღლება)",
+          "2025: „ბავშვებში განავლის შეუკავებლობა“ — Школа Сергея Бутрия (კურსი, კვალიფიკაციის ამაღლება)",
+          "2025: „თანმხლები დაავადებების მქონე ბავშვების ვაქცინაცია“ — Smartdoctor (კურსი, კვალიფიკაციის ამაღლება)",
+          "2025: „ბავშვთა გამონაყარი: ქვესტი პედიატრისთვის“ — Smartdoctor (კურსი, კვალიფიკაციის ამაღლება)",
+          "2025: „ცხელება ბავშვებში: დიაგნოსტიკის ალგორითმები“ — Smartdoctor (კურსი, კვალიფიკაციის ამაღლება)",
+          "2024: „ალერგოლოგია პედიატრიაში“ — Smartdoctor (კურსი, კვალიფიკაციის ამაღლება)",
+          "2024: „დაავადებები, რომლებიც შეიძლება არ არსებობდეს: ვაქცინაციით მართვადი ინფექციების პრევენცია“ — Smartdoctor (კურსი, კვალიფიკაციის ამაღლება)",
+          "2024: „ლაბირინთიდან გამოსვლა: ბავშვებში ინფექციური სინდრომების დიფერენციალური დიაგნოსტიკა“ — Smartdoctor (კურსი, კვალიფიკაციის ამაღლება)",
+          "2024: „ბავშვებში აუტისტური სპექტრის აშლილობის რისკების ადრეული გამოვლენა“ — Благотворительный фонд «Антон тут рядом» (კურსი, კვალიფიკაციის ამაღლება)",
+          "2017 — 2024: ასპირანტურა სპეციალობით „ინფექციური დაავადებები“ — ბელარუსის სახელმწიფო სამედიცინო უნივერსიტეტი, ბავშვთა ინფექციური დაავადებების კათედრა, მინსკი, ბელარუსი",
+          "2023: „სამედიცინო თავისებურებები და ფსიქოლოგიური ასპექტები ბავშვების განვითარებაში, რომლებსაც აქვთ ობლობისა და ძალადობის გამოცდილება“ — Благотворительный фонд «Волонтеры в помощь детям-сиротам» (კურსი, კვალიფიკაციის ამაღლება)",
+          "2020: „ცენტრალური და პერიფერიული ნერვული სისტემის ინფექციები ბავშვებში“ — ბელარუსის დიპლომისშემდგომი სამედიცინო განათლების აკადემია, მინსკი, ბელარუსი (კურსი, კვალიფიკაციის ამაღლება)",
+          "2020: „გადაუდებელი მდგომარეობები დერმატოვენეროლოგიაში“ — ბელარუსის დიპლომისშემდგომი სამედიცინო განათლების აკადემია, მინსკი, ბელარუსი (კურსი, კვალიფიკაციის ამაღლება)",
+          "2015: „სასუნთქი ორგანოების დაავადებები ბავშვთა ასაკში“ — ბელარუსის დიპლომისშემდგომი სამედიცინო განათლების აკადემია, მინსკი, ბელარუსი (კურსი, კვალიფიკაციის ამაღლება)",
+          "2014: ჰემატოლოგიის სპეციალიზებული სასწავლო კურსი (4 თვე) — ბელარუსის დიპლომისშემდგომი სამედიცინო განათლების აკადემია, მინსკი, ბელარუსი (კურსი, კვალიფიკაციის ამაღლება)",
+          "2013 — 2014: ინტერნატურა პედიატრიაში — ბავშვთა ონკოლოგიის, ჰემატოლოგიისა და იმუნოლოგიის რესპუბლიკური სამეცნიერო-პრაქტიკული ცენტრი, ბოროვლიანი, ბელარუსი",
+          "2007 — 2013: სამკურნალო საქმე (ექიმი) — ბელარუსის სახელმწიფო სამედიცინო უნივერსიტეტი, მინსკი, ბელარუსი"
+        ],
+        "hours": "ორშაბათი, ოთხშაბათი 10:00–17:00; შაბათი 10:00–15:00"
+      },
+      "ru": {
+        "name": "Маргарита Захаревич",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/CxIXu49c2hCpTVMv98b41KJasfbrNWgPwdiTtYqm.webp",
+        "specialties": [
+          "Педиатр",
+          "Детский Гематолог"
+        ],
+        "about": "**Образование**\n\n**2007–2013 | Белорусский государственный медицинский университет**\nМинск, Беларусь\nСпециальность: **врач**\nПродолжительность обучения: 6 лет\n\n**2013–2014 | Республиканский научно-практический центр детской онкологии, гематологии и иммунологии**\nБоровляны, Беларусь\n**Интернатура по педиатрии**\nПродолжительность: 1 год\n\n**2014 | Белорусская медицинская академия последипломного образования**\nМинск, Беларусь\n**Специализированный учебный курс по гематологии**\nПродолжительность: 4 месяца\n\n**2017–2024 | Белорусский государственный медицинский университет, кафедра детских инфекционных болезней**\nМинск, Беларусь\n**Аспирантура по специальности «Инфекционные болезни»**",
+        "experience": [
+          "2024 — сейчас: Врач-педиатр — Медицинский центр Rcheuli Medical, Тбилиси",
+          "2023 — 2024: Врач-педиатр — Медицинский центр IMC, Тбилиси",
+          "2020 — 2021: Врач-педиатр — Городская детская инфекционная клиническая больница, Минск, Беларусь",
+          "2016 — 2020: Врач-гематолог — Республиканский научно-практический центр детской онкологии, гематологии и иммунологии, Боровляны, Беларусь",
+          "2014 — 2016: Врач-педиатр — Республиканский научно-практический центр детской онкологии, гематологии и иммунологии, Боровляны, Беларусь",
+          "2013 — 2014: Врач-интерн — Республиканский научно-практический центр детской онкологии, гематологии и иммунологии, Боровляны, Беларусь",
+          "2012 — 2013: Медицинская сестра — Республиканский научно-практический центр детской онкологии, гематологии и иммунологии, Боровляны, Беларусь"
+        ],
+        "education": [
+          "2026: «50 оттенков молочного» — курс для практикующих врачей (консультант по грудному вскармливанию) — Минск, Беларусь (Курс, повышение квалификации)",
+          "2026: «Дисфункции евстахиевой трубы, отиты и патологии височно-нижнечелюстного сустава (ВНЧС)» — Общественная организация «Украинская платформа дистанционного обучения врачей» (Курс, повышение квалификации)",
+          "2025: «Приём ребёнка первого года жизни» — Школа Сергея Бутрия (Курс, повышение квалификации)",
+          "2025: «Недержание кала у детей» — Школа Сергея Бутрия (Курс, повышение квалификации)",
+          "2025: «Вакцинация детей с сопутствующими заболеваниями» — Smartdoctor (Курс, повышение квалификации)",
+          "2025: «Детские сыпи: квест для педиатра» — Smartdoctor (Курс, повышение квалификации)",
+          "2025: «Лихорадки у детей: алгоритмы диагностики» — Smartdoctor (Курс, повышение квалификации)",
+          "2024: «Аллергология в педиатрии» — Smartdoctor (Курс, повышение квалификации)",
+          "2024: «Болезни, которых может не быть: профилактика вакциноуправляемых инфекций» — Smartdoctor (Курс, повышение квалификации)",
+          "2024: «Выход из лабиринта: дифференциальная диагностика инфекционных синдромов у детей» — Smartdoctor (Курс, повышение квалификации)",
+          "2024: «Раннее выявление рисков РАС у детей» — Благотворительный фонд «Антон тут рядом» (Курс, повышение квалификации)",
+          "2017 — 2024: Аспирантура по специальности «Инфекционные болезни» — Белорусский государственный медицинский университет, кафедра детских инфекционных болезней, Минск, Беларусь",
+          "2023: «Медицинские тонкости и психологические особенности развития детей с опытом сиротства и жестокого обращения» — Благотворительный фонд «Волонтёры в помощь детям-сиротам» (Курс, повышение квалификации)",
+          "2020: «Инфекции центральной и периферической нервной системы у детей» — Белорусская медицинская академия последипломного образования, Минск, Беларусь (Курс, повышение квалификации)",
+          "2020: «Неотложные состояния в дерматовенерологии» — Белорусская медицинская академия последипломного образования, Минск, Беларусь (Курс, повышение квалификации)",
+          "2015: «Заболевания органов дыхания в детском возрасте» — Белорусская медицинская академия последипломного образования, Минск, Беларусь (Курс, повышение квалификации)",
+          "2014: Специализированный учебный курс по гематологии (4 месяца) — Белорусская медицинская академия последипломного образования, Минск, Беларусь (Курс, повышение квалификации)",
+          "2013 — 2014: Интернатура по педиатрии — Республиканский научно-практический центр детской онкологии, гематологии и иммунологии, Боровляны, Беларусь",
+          "2007 — 2013: Лечебное дело (врач) — Белорусский государственный медицинский университет, Минск, Беларусь"
+        ],
+        "hours": "Понедельник, Среда 10:00–17:00; Суббота 10:00–15:00"
+      },
+      "en": {
+        "name": "Margarita Zakharevich",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/CxIXu49c2hCpTVMv98b41KJasfbrNWgPwdiTtYqm.webp",
+        "specialties": [
+          "Pediatrician",
+          "Child hematologist"
+        ],
+        "about": "**Education**\n\n**2007–2013 | Belarusian State Medical University**\nMinsk, Belarus\nQualification: **Physician**\nDuration: 6 years\n\n**2013–2014 | Republican Scientific and Practical Center for Pediatric Oncology, Hematology and Immunology**\nBorovlyany, Belarus\n**Internship in Pediatrics**\nDuration: 1 year\n\n**2014 | Belarusian Medical Academy of Postgraduate Education**\nMinsk, Belarus\n**Specialized Training Course in Hematology**\nDuration: 4 months\n\n**2017–2024 | Belarusian State Medical University, Department of Pediatric Infectious Diseases**\nMinsk, Belarus\n**Postgraduate studies (PhD program) in Infectious Diseases**",
+        "experience": [
+          "2024 — present: Paediatrician — Rcheuli Medical Centre, Tbilisi",
+          "2023 — 2024: Paediatrician — IMC Medical Centre, Tbilisi",
+          "2020 — 2021: Paediatrician — City Children’s Infectious Diseases Clinical Hospital, Minsk, Belarus",
+          "2016 — 2020: Haematologist — Republican Scientific and Practical Centre for Paediatric Oncology, Haematology and Immunology, Borovlyany, Belarus",
+          "2014 — 2016: Paediatrician — Republican Scientific and Practical Centre for Paediatric Oncology, Haematology and Immunology, Borovlyany, Belarus",
+          "2013 — 2014: Intern physician — Republican Scientific and Practical Centre for Paediatric Oncology, Haematology and Immunology, Borovlyany, Belarus",
+          "2012 — 2013: Nurse — Republican Scientific and Practical Centre for Paediatric Oncology, Haematology and Immunology, Borovlyany, Belarus"
+        ],
+        "education": [
+          "2026: “50 Shades of Milk” — course for practising doctors (breastfeeding consultant) — Minsk, Belarus (Course or training)",
+          "2026: “Eustachian tube dysfunction, otitis and temporomandibular joint (TMJ) disorders” — Ukrainian Platform for Distance Learning of Doctors (NGO) (Course or training)",
+          "2025: “Seeing an infant in the first year of life” — Sergey Butriy School (Course or training)",
+          "2025: “Faecal incontinence in children” — Sergey Butriy School (Course or training)",
+          "2025: “Vaccinating children with comorbidities” — Smartdoctor (Course or training)",
+          "2025: “Childhood rashes: a quest for the paediatrician” — Smartdoctor (Course or training)",
+          "2025: “Fever in children: diagnostic algorithms” — Smartdoctor (Course or training)",
+          "2024: “Allergology in paediatrics” — Smartdoctor (Course or training)",
+          "2024: “Diseases that need not happen: prevention of vaccine-preventable infections” — Smartdoctor (Course or training)",
+          "2024: “Way out of the labyrinth: differential diagnosis of infectious syndromes in children” — Smartdoctor (Course or training)",
+          "2024: “Early detection of autism spectrum disorder risks in children” — Anton Is Right Here charity foundation (Course or training)",
+          "2017 — 2024: Postgraduate studies in Infectious Diseases — Belarusian State Medical University, Department of Paediatric Infectious Diseases, Minsk, Belarus",
+          "2023: “Medical nuances and psychological aspects of development in children with experience of orphanhood and abuse” — Volunteers to Help Orphans charity foundation (Course or training)",
+          "2020: “Infections of the central and peripheral nervous system in children” — Belarusian Medical Academy of Postgraduate Education, Minsk, Belarus (Course or training)",
+          "2020: “Emergencies in dermatovenereology” — Belarusian Medical Academy of Postgraduate Education, Minsk, Belarus (Course or training)",
+          "2015: “Respiratory diseases in childhood” — Belarusian Medical Academy of Postgraduate Education, Minsk, Belarus (Course or training)",
+          "2014: Specialised training course in Haematology (4 months) — Belarusian Medical Academy of Postgraduate Education, Minsk, Belarus (Course or training)",
+          "2013 — 2014: Internship in Paediatrics — Republican Scientific and Practical Centre for Paediatric Oncology, Haematology and Immunology, Borovlyany, Belarus",
+          "2007 — 2013: General Medicine (MD) — Belarusian State Medical University, Minsk, Belarus"
+        ],
+        "hours": "Monday, Wednesday 10:00–17:00; Saturday 10:00–15:00"
+      }
+    }
+  },
+  {
+    "slug": "salome-ahvlediani",
+    "workplace_id": "e0b0a15b-f98a-4cb5-aaa6-37497f2ed314",
+    "doctor_key": "6770d64860730420",
+    "booking_mode": "slots",
+    "price_amount": 100,
+    "duration_minutes": 60,
+    "languages": [
+      "en",
+      "ka",
+      "ru"
+    ],
+    "phone": null,
+    "branch": "რჩეული პეკინი",
+    "address": {
+      "en": "Pekini Avenue, 5",
+      "ru": "Проспект Пекина, 5",
+      "ka": "პეკინის გამზირი, 5"
+    },
+    "photo_url": "/images/doctors/salome-ahvlediani.webp",
+    "locales": {
+      "ka": {
+        "name": "სალომე ახვლედიანი",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/lJA5HXDQWx6hTGY6Abzt6GcqjS7E3xR8Gsualizc.webp",
+        "specialties": [
+          "პედიატრი"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [
+          "04.2023: სახელმწიფო სერტიფიკატი: პედიატრია — საქართველოს ჯანდაცვის სამინისტრო, თბილისი (კურსი, კვალიფიკაციის ამაღლება)"
+        ],
+        "hours": "სამშაბათი 12:00–18:00; ხუთშაბათი 14:00–18:00"
+      },
+      "ru": {
+        "name": "Саломе Ахвледиани",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/lJA5HXDQWx6hTGY6Abzt6GcqjS7E3xR8Gsualizc.webp",
+        "specialties": [
+          "Педиатр"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [
+          "04.2023: Государственный сертификат специалиста: педиатрия — Министерство здравоохранения Грузии, Тбилиси (Курс, повышение квалификации)"
+        ],
+        "hours": "Вторник 12:00–18:00; Четверг 14:00–18:00"
+      },
+      "en": {
+        "name": "Salome Akhvlediani",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/lJA5HXDQWx6hTGY6Abzt6GcqjS7E3xR8Gsualizc.webp",
+        "specialties": [
+          "Pediatrician"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [
+          "04.2023: State specialist certificate: pediatrics — Ministry of Health of Georgia, Tbilisi (Course or training)"
+        ],
+        "hours": "Tuesday 12:00–18:00; Thursday 14:00–18:00"
+      }
+    }
+  },
+  {
+    "slug": "ia-khachidze",
+    "workplace_id": "23cea0bf-b58a-42b1-8a63-105e7a109900",
+    "doctor_key": "300e9762e785530b",
+    "booking_mode": "request",
+    "price_amount": 100,
+    "duration_minutes": 30,
+    "languages": [],
+    "phone": null,
+    "branch": "რჩეული პეკინი",
+    "address": {
+      "en": "Pekini Avenue, 5",
+      "ru": "Проспект Пекина, 5",
+      "ka": "პეკინის გამზირი, 5"
+    },
+    "photo_url": "/images/doctors/ia-khachidze.jpg",
+    "locales": {
+      "ka": {
+        "name": "ია ხაჩიძე",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/WQsUNjTOTxXMUQPXKATqXwvN6HpgPRWa6kPHV9sw.jpg",
+        "specialties": [
+          "ნევროლოგი"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": ""
+      },
+      "ru": {
+        "name": "Ииа Хачидзе",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/WQsUNjTOTxXMUQPXKATqXwvN6HpgPRWa6kPHV9sw.jpg",
+        "specialties": [
+          "Невролог"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": ""
+      },
+      "en": {
+        "name": "Ia Khachidze",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/WQsUNjTOTxXMUQPXKATqXwvN6HpgPRWa6kPHV9sw.jpg",
+        "specialties": [
+          "Neurologist"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": ""
+      }
+    }
+  },
+  {
+    "slug": "vasilij-bondarev",
+    "workplace_id": "22cb33fe-b0cd-4b43-8b2f-e08310462e8e",
+    "doctor_key": "a60c6472ea32c9f2",
+    "booking_mode": "phone",
+    "price_amount": 130,
+    "duration_minutes": 45,
+    "languages": [
+      "en",
+      "ru"
+    ],
+    "phone": "+995551066066",
+    "branch": "რჩეული პეკინი",
+    "address": {
+      "en": "Pekini Avenue, 5",
+      "ru": "Проспект Пекина, 5",
+      "ka": "პეკინის გამზირი, 5"
+    },
+    "photo_url": "/images/doctors/vasilij-bondarev.jpg",
+    "locales": {
+      "ka": {
+        "name": "ვასილიი ბონდარევ",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/tGN3tFZO7RLaoz5vc7t8Vs6CcRXfzcfOokxBJdVi.jpg",
+        "specialties": [
+          "ორთოპედი",
+          "ტრავმატოლოგი",
+          "რეაბილიტოლოგი"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": ""
+      },
+      "ru": {
+        "name": "Василий Бондарев",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/tGN3tFZO7RLaoz5vc7t8Vs6CcRXfzcfOokxBJdVi.jpg",
+        "specialties": [
+          "Ортопед",
+          "Травматолог",
+          "Реабилитолог"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": ""
+      },
+      "en": {
+        "name": "Vasiliy Bondarev",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/tGN3tFZO7RLaoz5vc7t8Vs6CcRXfzcfOokxBJdVi.jpg",
+        "specialties": [
+          "Orthopedist",
+          "Traumatologist",
+          "Rehabilitation specialist"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": ""
+      }
+    }
+  },
+  {
+    "slug": "karaman-fagava",
+    "workplace_id": "def1c2ff-d60d-496a-b8ae-ae40e410c13a",
+    "doctor_key": "ce3d51664366a347",
+    "booking_mode": "request",
+    "price_amount": 130,
+    "duration_minutes": 30,
+    "languages": [
+      "ka",
+      "ru"
+    ],
+    "phone": null,
+    "branch": "რჩეული პეკინი",
+    "address": {
+      "en": "Pekini Avenue, 5",
+      "ru": "Проспект Пекина, 5",
+      "ka": "პეკინის გამზირი, 5"
+    },
+    "photo_url": "/images/doctors/karaman-fagava.png",
+    "locales": {
+      "ka": {
+        "name": "ყარამან ფაღავა",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/lltT4G0onsUBny5TD2WSIEgoQUqhs62gvjsscd7X.png",
+        "specialties": [
+          "პედიატრი",
+          "გასტროენტეროლოგი"
+        ],
+        "about": "დაიბადა თბილისში. 1971 წელს დაამთავრა თბილისის სახელმწიფო სამედიცინო ინსტიტუტის სამკურნალო ფაკულტეტი.\n\nარის მედიცინის მეცნიერებათა დოქტორი და პროფესორი. 1975 წელს დაიცვა საკანდიდატო დისერტაცია თემაზე: „ბავშვთა ასაკში მიკოპლაზმური რესპირატორული ინფექციის ეტიოპათოგენეზისა და კლინიკის ზოგიერთი საკითხი“. 1990 წელს მოსკოვში დაიცვა სადოქტორო დისერტაცია თემაზე: „სასუნთქი სისტემის დაავადებების ლაზეროთერაპია ბავშვთა ასაკში“.\n\nმისი სამეცნიერო ინტერესების სფერო მოიცავს ბავშვთა და მოზარდთა მედიცინასა და ფიზიოლოგიას, მათ ჯანმრთელობასა და განვითარებას.\n\nარის 600-ზე მეტი სამეცნიერო პუბლიკაციის, მათ შორის სამი სახელმძღვანელოსა და ხუთი მონოგრაფიის ავტორი. ასევე გამოქვეყნებული აქვს ნაშრომები ისტორიულ-გენეალოგიურ თემატიკაზე.",
+        "experience": [],
+        "education": [],
+        "hours": ""
+      },
+      "ru": {
+        "name": "Караман Фагава",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/lltT4G0onsUBny5TD2WSIEgoQUqhs62gvjsscd7X.png",
+        "specialties": [
+          "Педиатр",
+          "Гастроэнтеролог"
+        ],
+        "about": "Родился в Тбилиси, Грузия. В 1971 году окончил(а) лечебный факультет Тбилисского государственного медицинского института.\n\nДоктор медицинских наук, профессор. В 1975 году защитил(а) кандидатскую диссертацию на тему: «Некоторые вопросы этиопатогенеза и клиники микоплазменной респираторной инфекции в детском возрасте». В 1990 году в Москве защитил(а) докторскую диссертацию на тему: «Лазеротерапия заболеваний органов дыхания в детском возрасте».\n\nНаучные интересы охватывают педиатрию, медицину и физиологию подросткового возраста, а также вопросы здоровья и развития детей и подростков.\n\nАвтор более 600 научных публикаций, в том числе трёх учебников и пяти монографий. Также имеет публикации, посвящённые историко-генеалогической тематике.",
+        "experience": [],
+        "education": [],
+        "hours": ""
+      },
+      "en": {
+        "name": "Karaman Fagava",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/lltT4G0onsUBny5TD2WSIEgoQUqhs62gvjsscd7X.png",
+        "specialties": [
+          "Pediatrician",
+          "Gastroenterologist"
+        ],
+        "about": "Born in Tbilisi, Georgia. Graduated from the Faculty of General Medicine of Tbilisi State Medical Institute in 1971.\n\nHolds a Doctor of Medical Sciences degree and the academic title of Professor. In 1975, defended a dissertation entitled \"Certain Aspects of the Etiopathogenesis and Clinical Presentation of Mycoplasmal Respiratory Infections in Children.\" In 1990, defended a doctoral dissertation in Moscow entitled \"Laser Therapy for Respiratory Diseases in Childhood.\"\n\nScientific interests include pediatrics, adolescent medicine and physiology, with a particular focus on child and adolescent health and development.\n\nAuthor of more than 600 scientific publications, including three textbooks and five monographs. Has also published works on historical and genealogical subjects.",
+        "experience": [],
+        "education": [],
+        "hours": ""
+      }
+    }
+  },
+  {
+    "slug": "saila-alieva",
+    "workplace_id": "4b49af39-4efd-4e17-a5f6-90ce02d23722",
+    "doctor_key": "3a20fcbd5768788b",
+    "booking_mode": "slots",
+    "price_amount": 130,
+    "duration_minutes": 45,
+    "languages": [
+      "az",
+      "ru",
+      "tr"
+    ],
+    "phone": null,
+    "branch": "რჩეული პეკინი",
+    "address": {
+      "en": "Pekini Avenue, 5",
+      "ru": "Проспект Пекина, 5",
+      "ka": "პეკინის გამზირი, 5"
+    },
+    "photo_url": "/images/doctors/saila-alieva.png",
+    "locales": {
+      "ka": {
+        "name": "საილა ალიევა",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/WrJUrUovzBcYYxz844pKFrcmHlgvxcCWbHaDmKWM.png",
+        "specialties": [
+          "დერმატოლოგი"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": "ორშაბათი 11:00–17:00; ოთხშაბათი 10:00–13:00; შაბათი 11:00–15:00"
+      },
+      "ru": {
+        "name": "Саила Алиева",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/WrJUrUovzBcYYxz844pKFrcmHlgvxcCWbHaDmKWM.png",
+        "specialties": [
+          "Дерматолог"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": "Понедельник 11:00–17:00; Среда 10:00–13:00; Суббота 11:00–15:00"
+      },
+      "en": {
+        "name": "Saila Alieva",
+        "photo_url": "https://bigmed.ge/media/serve/media/doctors/original/WrJUrUovzBcYYxz844pKFrcmHlgvxcCWbHaDmKWM.png",
+        "specialties": [
+          "Dermatologist"
+        ],
+        "about": "",
+        "experience": [],
+        "education": [],
+        "hours": "Monday 11:00–17:00; Wednesday 10:00–13:00; Saturday 11:00–15:00"
+      }
+    }
+  }
+]

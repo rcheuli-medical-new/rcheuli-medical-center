@@ -7,8 +7,8 @@ import { ServicesPreview } from "@/components/site/ServicesPreview";
 import { DoctorsPreview } from "@/components/site/DoctorsPreview";
 import { Contacts } from "@/components/site/Contacts";
 import { Footer } from "@/components/site/Footer";
+import { getPreviewDoctors } from "@/lib/clinic-preview";
 import type {
-  Doctor,
   Promotion,
   Service,
   ServiceCategory,
@@ -20,7 +20,7 @@ export const revalidate = 0;
 export default async function Home() {
   const supabase = await createClient();
 
-  const [aboutRes, promotionsRes, categoriesRes, servicesRes, doctorsRes] =
+  const [aboutRes, promotionsRes, categoriesRes, servicesRes] =
     await Promise.all([
       supabase.from("site_content").select("*").eq("key", "about_us").maybeSingle(),
       supabase
@@ -30,18 +30,13 @@ export default async function Home() {
         .order("sort_order"),
       supabase.from("service_categories").select("*").order("sort_order"),
       supabase.from("services").select("*").order("sort_order"),
-      supabase
-        .from("doctors")
-        .select("*")
-        .eq("is_active", true)
-        .order("sort_order"),
     ]);
 
   const about = (aboutRes.data as SiteContent | null) ?? null;
   const promotions = (promotionsRes.data as Promotion[] | null) ?? [];
   const categories = (categoriesRes.data as ServiceCategory[] | null) ?? [];
   const services = (servicesRes.data as Service[] | null) ?? [];
-  const doctors = (doctorsRes.data as Doctor[] | null) ?? [];
+  const doctors = getPreviewDoctors();
 
   return (
     <>

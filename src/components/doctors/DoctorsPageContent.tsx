@@ -3,13 +3,13 @@
 import { useMemo, useState } from "react";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { DoctorCard } from "./DoctorCard";
-import type { Doctor } from "@/types/database";
+import type { PreviewDoctor } from "@/lib/clinic-preview";
 
 function normalize(value: string) {
   return value.trim().toLowerCase();
 }
 
-export function DoctorsPageContent({ doctors }: { doctors: Doctor[] }) {
+export function DoctorsPageContent({ doctors }: { doctors: PreviewDoctor[] }) {
   const { t, lang } = useLanguage();
   const [query, setQuery] = useState("");
   const [activeFilter, setActiveFilter] = useState<string | null>(null);
@@ -17,11 +17,7 @@ export function DoctorsPageContent({ doctors }: { doctors: Doctor[] }) {
   const filters = useMemo(() => {
     const seen = new Map<string, string>();
     for (const doctor of doctors) {
-      const specialty =
-        (doctor[`specialty_${lang}` as keyof Doctor] as string | null) ?? "";
-      const tags =
-        (doctor[`tags_${lang}` as keyof Doctor] as string[] | null) ?? [];
-      for (const value of [specialty, ...tags]) {
+      for (const value of doctor.locales[lang].specialties) {
         if (!value || !value.trim()) continue;
         const key = normalize(value);
         if (!seen.has(key)) seen.set(key, value.trim());
@@ -34,21 +30,19 @@ export function DoctorsPageContent({ doctors }: { doctors: Doctor[] }) {
 
   const visibleDoctors = useMemo(() => {
     return doctors.filter((doctor) => {
-      const specialty =
-        (doctor[`specialty_${lang}` as keyof Doctor] as string | null) ?? "";
-      const tags =
-        (doctor[`tags_${lang}` as keyof Doctor] as string[] | null) ?? [];
-
+      const specialties = doctor.locales[lang].specialties;
       if (activeFilter) {
         const key = normalize(activeFilter);
-        const matchesFilter =
-          normalize(specialty) === key ||
-          tags.some((tag) => normalize(tag) === key);
-        if (!matchesFilter) return false;
+        if (!specialties.some((specialty) => normalize(specialty) === key)) {
+          return false;
+        }
       }
 
       if (normalizedQuery) {
-        const haystack = `${doctor.full_name} ${specialty}`.toLowerCase();
+        const names = Object.values(doctor.locales)
+          .map((copy) => copy.name)
+          .join(" ");
+        const haystack = `${names} ${specialties.join(" ")}`.toLowerCase();
         if (!haystack.includes(normalizedQuery)) return false;
       }
 
@@ -109,7 +103,8 @@ export function DoctorsPageContent({ doctors }: { doctors: Doctor[] }) {
             </button>
             {filters.map((filter) => {
               const isActive =
-                activeFilter !== null && normalize(activeFilter) === normalize(filter);
+                activeFilter !== null &&
+                normalize(activeFilter) === normalize(filter);
               return (
                 <button
                   key={filter}
@@ -138,7 +133,7 @@ export function DoctorsPageContent({ doctors }: { doctors: Doctor[] }) {
         ) : (
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {visibleDoctors.map((doctor) => (
-              <DoctorCard key={doctor.id} doctor={doctor} />
+              <DoctorCard key={doctor.slug} doctor={doctor} />
             ))}
           </div>
         )}
