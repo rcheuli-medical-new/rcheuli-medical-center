@@ -28,12 +28,12 @@ export function DoctorProfile({ doctor }: { doctor: PreviewDoctor }) {
 
       <div className="mt-6 grid items-start gap-8 lg:grid-cols-[320px_1fr]">
         <div className="overflow-hidden rounded-2xl border border-border-soft bg-surface shadow-sm">
-          <div className="relative aspect-[4/5] bg-surface-muted">
+          <div className="relative aspect-[4/5] overflow-hidden bg-surface-muted">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={doctor.photoUrl || DOCTOR_PLACEHOLDER}
               alt={name}
-              className="h-full w-full object-cover"
+              className="absolute inset-0 h-full w-full object-cover object-[center_20%]"
             />
           </div>
         </div>
